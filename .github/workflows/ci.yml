@@ -85,3 +85,30 @@ jobs:
           file: server/Dockerfile
           push: true
           tags: ghcr.io/${{ steps.image.outputs.repo }}/server:latest
+
+  deploy-vercel:
+    runs-on: ubuntu-latest
+    needs: [frontend, e2e]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Deploy Gitify to Vercel Production
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+          VITE_DYNO_POLICY_URL: ${{ vars.DYNO_POLICY_URL }}
+          VITE_DYNO_REWARD_URL: ${{ vars.DYNO_REWARD_URL }}
+        run: |
+          if [ -z "$VERCEL_TOKEN" ] || [ -z "$VERCEL_ORG_ID" ] || [ -z "$VERCEL_PROJECT_ID" ]; then
+            echo "Vercel secrets (VERCEL_TOKEN, VERCEL_ORG_ID, VERCEL_PROJECT_ID) are not configured yet; skipping GitHub Actions Vercel deploy."
+            exit 0
+          fi
+          npx --yes vercel pull --yes --environment=production --token="$VERCEL_TOKEN"
+          npx --yes vercel build --prod --token="$VERCEL_TOKEN"
+          npx --yes vercel deploy --prebuilt --prod --token="$VERCEL_TOKEN"

@@ -417,6 +417,6847 @@ var DynoDanSDK = (() => {
     return { arms, policy, admittedArmIds, prunedArmIds: [...pruned] };
   }
 
+  // src/engine/globalEventsCatalog.json
+  var globalEventsCatalog_default = [
+    {
+      id: "au-australia-day",
+      name: "Australia Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "01-26",
+      endDate: "01-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Celebrate Australia Day",
+      themeKey: "editorial",
+      priority: 75,
+      tags: [
+        "national day"
+      ]
+    },
+    {
+      id: "br-carnival",
+      name: "Brazil Carnival Season",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "02-01",
+      endDate: "03-15",
+      category: "cultural",
+      motif: "lantern",
+      callout: "Join the Carnival celebration",
+      themeKey: "indiaFestive",
+      priority: 85,
+      tags: [
+        "carnival"
+      ]
+    },
+    {
+      id: "ca-canada-day",
+      name: "Canada Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "07-01",
+      endDate: "07-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Celebrate Canada Day",
+      themeKey: "editorial",
+      priority: 75,
+      tags: [
+        "national day"
+      ]
+    },
+    {
+      id: "de-christmas-markets",
+      name: "German Christmas Markets",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "11-25",
+      endDate: "12-24",
+      category: "cultural",
+      motif: "frost",
+      callout: "Discover the Christmas market season",
+      themeKey: "holiday",
+      priority: 80,
+      tags: [
+        "winter market"
+      ]
+    },
+    {
+      id: "de-oktoberfest",
+      name: "Oktoberfest",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "09-16",
+      endDate: "10-03",
+      category: "cultural",
+      motif: "market",
+      callout: "Celebrate Oktoberfest",
+      themeKey: "harvest",
+      priority: 85,
+      tags: [
+        "munich"
+      ]
+    },
+    {
+      id: "fr-bastille-day",
+      name: "Bastille Day",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "07-14",
+      endDate: "07-14",
+      category: "civic",
+      motif: "sun",
+      callout: "Celebrate Bastille Day",
+      themeKey: "editorial",
+      priority: 75,
+      tags: [
+        "fete nationale"
+      ]
+    },
+    {
+      id: "gb-boxing-day",
+      name: "Boxing Day",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "12-26",
+      endDate: "12-26",
+      category: "civic",
+      motif: "frost",
+      callout: "Explore Boxing Day offers",
+      themeKey: "holiday",
+      priority: 70,
+      tags: [
+        "holiday"
+      ]
+    },
+    {
+      id: "global-holiday-shopping",
+      name: "Holiday Shopping",
+      region: "GLOBAL",
+      countryCode: "GLOBAL",
+      startDate: "11-20",
+      endDate: "12-31",
+      category: "retail",
+      motif: "market",
+      callout: "Explore seasonal offers",
+      themeKey: "holiday",
+      priority: 30,
+      tags: [
+        "retail",
+        "shopping"
+      ]
+    },
+    {
+      id: "global-new-year",
+      name: "New Year",
+      region: "GLOBAL",
+      countryCode: "GLOBAL",
+      startDate: "12-31",
+      endDate: "01-02",
+      category: "cultural",
+      motif: "sun",
+      callout: "Welcome a fresh year",
+      themeKey: "holiday",
+      priority: 50,
+      tags: [
+        "new year"
+      ]
+    },
+    {
+      id: "global-spring",
+      name: "Spring Season",
+      region: "GLOBAL",
+      countryCode: "GLOBAL",
+      startDate: "03-01",
+      endDate: "05-31",
+      category: "seasonal",
+      motif: "sakura",
+      callout: "Welcome the spring season",
+      themeKey: "sakura",
+      priority: 20,
+      tags: [
+        "spring"
+      ]
+    },
+    {
+      id: "global-summer",
+      name: "Summer Season",
+      region: "GLOBAL",
+      countryCode: "GLOBAL",
+      startDate: "06-01",
+      endDate: "08-31",
+      category: "seasonal",
+      motif: "sun",
+      callout: "Make the most of summer",
+      themeKey: "editorial",
+      priority: 20,
+      tags: [
+        "summer"
+      ]
+    },
+    {
+      id: "global-winter",
+      name: "Winter Season",
+      region: "GLOBAL",
+      countryCode: "GLOBAL",
+      startDate: "12-01",
+      endDate: "02-28",
+      category: "seasonal",
+      motif: "frost",
+      callout: "Discover the winter season",
+      themeKey: "arctic",
+      priority: 20,
+      tags: [
+        "winter"
+      ]
+    },
+    {
+      id: "holiday-au-2026-01-01-new-year-s-day",
+      name: "New Year's Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-01-01",
+      endDate: "2026-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe New Year's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-01-26-australia-day",
+      name: "Australia Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-01-26",
+      endDate: "2026-01-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Australia Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Australia Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-03-02-labour-day",
+      name: "Labour Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-03-02",
+      endDate: "2026-03-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Labour Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-03-09-adelaide-cup-day",
+      name: "Adelaide Cup Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-03-09",
+      endDate: "2026-03-09",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Adelaide Cup Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Adelaide Cup Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-03-09-canberra-day",
+      name: "Canberra Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-03-09",
+      endDate: "2026-03-09",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Canberra Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Canberra Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-03-09-eight-hours-day",
+      name: "Eight Hours Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-03-09",
+      endDate: "2026-03-09",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Eight Hours Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Eight Hours Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-03-09-labour-day",
+      name: "Labour Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-03-09",
+      endDate: "2026-03-09",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Labour Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-04-03-good-friday",
+      name: "Good Friday",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-04-03",
+      endDate: "2026-04-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Good Friday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Good Friday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-04-04-holy-saturday",
+      name: "Easter Eve",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-04-04",
+      endDate: "2026-04-04",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Easter Eve",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Holy Saturday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-04-05-easter-sunday",
+      name: "Easter Sunday",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-04-05",
+      endDate: "2026-04-05",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Easter Sunday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Easter Sunday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-04-06-easter-monday",
+      name: "Easter Monday",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-04-06",
+      endDate: "2026-04-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Easter Monday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Easter Monday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-04-25-anzac-day",
+      name: "Anzac Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-04-25",
+      endDate: "2026-04-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Anzac Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Anzac Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-04-27-anzac-day",
+      name: "Anzac Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-04-27",
+      endDate: "2026-04-27",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Anzac Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Anzac Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-05-04-labour-day",
+      name: "Labour Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-05-04",
+      endDate: "2026-05-04",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Labour Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-05-04-may-day",
+      name: "May Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-05-04",
+      endDate: "2026-05-04",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe May Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "May Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-06-01-reconciliation-day",
+      name: "Reconciliation Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-06-01",
+      endDate: "2026-06-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Reconciliation Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Reconciliation Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-06-01-western-australia-day",
+      name: "Western Australia Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-06-01",
+      endDate: "2026-06-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Western Australia Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Western Australia Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-06-08-king-s-birthday",
+      name: "King's Birthday",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-06-08",
+      endDate: "2026-06-08",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe King's Birthday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "King's Birthday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-08-03-picnic-day",
+      name: "Picnic Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-08-03",
+      endDate: "2026-08-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Picnic Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Picnic Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-09-25-friday-before-afl-grand-final",
+      name: "Friday before AFL Grand Final",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-09-25",
+      endDate: "2026-09-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Friday before AFL Grand Final",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Friday before AFL Grand Final",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-09-28-king-s-birthday",
+      name: "King's Birthday",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-09-28",
+      endDate: "2026-09-28",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe King's Birthday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "King's Birthday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-10-05-king-s-birthday",
+      name: "King's Birthday",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-10-05",
+      endDate: "2026-10-05",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe King's Birthday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "King's Birthday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-10-05-labour-day",
+      name: "Labour Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-10-05",
+      endDate: "2026-10-05",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Labour Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-11-03-melbourne-cup",
+      name: "Melbourne Cup",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-11-03",
+      endDate: "2026-11-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Melbourne Cup",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Melbourne Cup",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-12-25-christmas-day",
+      name: "Christmas Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-12-25",
+      endDate: "2026-12-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Christmas Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2026-12-28-st-stephen-s-day",
+      name: "Boxing Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2026-12-28",
+      endDate: "2026-12-28",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Boxing Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "St. Stephen's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-01-01-new-year-s-day",
+      name: "New Year's Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-01-01",
+      endDate: "2027-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe New Year's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-01-26-australia-day",
+      name: "Australia Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-01-26",
+      endDate: "2027-01-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Australia Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Australia Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-03-01-labour-day",
+      name: "Labour Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-03-01",
+      endDate: "2027-03-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Labour Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-03-08-adelaide-cup-day",
+      name: "Adelaide Cup Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-03-08",
+      endDate: "2027-03-08",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Adelaide Cup Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Adelaide Cup Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-03-08-canberra-day",
+      name: "Canberra Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-03-08",
+      endDate: "2027-03-08",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Canberra Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Canberra Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-03-08-eight-hours-day",
+      name: "Eight Hours Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-03-08",
+      endDate: "2027-03-08",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Eight Hours Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Eight Hours Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-03-08-labour-day",
+      name: "Labour Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-03-08",
+      endDate: "2027-03-08",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Labour Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-03-26-good-friday",
+      name: "Good Friday",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-03-26",
+      endDate: "2027-03-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Good Friday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Good Friday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-03-27-holy-saturday",
+      name: "Easter Eve",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-03-27",
+      endDate: "2027-03-27",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Easter Eve",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Holy Saturday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-03-28-easter-sunday",
+      name: "Easter Sunday",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-03-28",
+      endDate: "2027-03-28",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Easter Sunday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Easter Sunday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-03-29-easter-monday",
+      name: "Easter Monday",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-03-29",
+      endDate: "2027-03-29",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Easter Monday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Easter Monday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-04-25-anzac-day",
+      name: "Anzac Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-04-25",
+      endDate: "2027-04-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Anzac Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Anzac Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-04-26-anzac-day",
+      name: "Anzac Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-04-26",
+      endDate: "2027-04-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Anzac Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Anzac Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-05-03-labour-day",
+      name: "Labour Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-05-03",
+      endDate: "2027-05-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Labour Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-05-03-may-day",
+      name: "May Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-05-03",
+      endDate: "2027-05-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe May Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "May Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-05-31-reconciliation-day",
+      name: "Reconciliation Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-05-31",
+      endDate: "2027-05-31",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Reconciliation Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Reconciliation Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-06-07-western-australia-day",
+      name: "Western Australia Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-06-07",
+      endDate: "2027-06-07",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Western Australia Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Western Australia Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-06-14-king-s-birthday",
+      name: "King's Birthday",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-06-14",
+      endDate: "2027-06-14",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe King's Birthday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "King's Birthday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-08-02-picnic-day",
+      name: "Picnic Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-08-02",
+      endDate: "2027-08-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Picnic Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Picnic Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-09-24-friday-before-afl-grand-final-tentative-date",
+      name: "Friday before AFL Grand Final (Tentative Date)",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-09-24",
+      endDate: "2027-09-24",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Friday before AFL Grand Final (Tentative Date)",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Friday before AFL Grand Final (Tentative Date)",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-09-27-king-s-birthday",
+      name: "King's Birthday",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-09-27",
+      endDate: "2027-09-27",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe King's Birthday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "King's Birthday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-10-04-king-s-birthday",
+      name: "King's Birthday",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-10-04",
+      endDate: "2027-10-04",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe King's Birthday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "King's Birthday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-10-04-labour-day",
+      name: "Labour Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-10-04",
+      endDate: "2027-10-04",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Labour Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-11-02-melbourne-cup",
+      name: "Melbourne Cup",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-11-02",
+      endDate: "2027-11-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Melbourne Cup",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Melbourne Cup",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-12-27-christmas-day",
+      name: "Christmas Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-12-27",
+      endDate: "2027-12-27",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Christmas Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-au-2027-12-28-st-stephen-s-day",
+      name: "Boxing Day",
+      region: "AU",
+      countryCode: "AU",
+      startDate: "2027-12-28",
+      endDate: "2027-12-28",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Boxing Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "St. Stephen's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2026-01-01-new-year-s-day",
+      name: "Confraterniza\xE7\xE3o Universal",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2026-01-01",
+      endDate: "2026-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Confraterniza\xE7\xE3o Universal",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2026-02-16-carnival",
+      name: "Carnaval",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2026-02-16",
+      endDate: "2026-02-16",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Carnaval",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Carnival",
+        "Bank",
+        "Optional"
+      ]
+    },
+    {
+      id: "holiday-br-2026-02-17-carnival",
+      name: "Carnaval",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2026-02-17",
+      endDate: "2026-02-17",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Carnaval",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Carnival",
+        "Bank",
+        "Optional"
+      ]
+    },
+    {
+      id: "holiday-br-2026-04-03-good-friday",
+      name: "Sexta-feira Santa",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2026-04-03",
+      endDate: "2026-04-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Sexta-feira Santa",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Good Friday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2026-04-05-easter-sunday",
+      name: "Domingo de P\xE1scoa",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2026-04-05",
+      endDate: "2026-04-05",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Domingo de P\xE1scoa",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Easter Sunday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2026-04-21-tiradentes",
+      name: "Dia de Tiradentes",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2026-04-21",
+      endDate: "2026-04-21",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Dia de Tiradentes",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Tiradentes",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2026-05-01-labour-day",
+      name: "Dia do Trabalhador",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2026-05-01",
+      endDate: "2026-05-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Dia do Trabalhador",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2026-06-04-corpus-christi",
+      name: "Corpus Christi",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2026-06-04",
+      endDate: "2026-06-04",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Corpus Christi",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Corpus Christi",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2026-07-09-constitutionalist-revolution-of-1932",
+      name: "Revolu\xE7\xE3o Constitucionalista de 1932",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2026-07-09",
+      endDate: "2026-07-09",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Revolu\xE7\xE3o Constitucionalista de 1932",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Constitutionalist Revolution of 1932",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2026-09-07-independence-day",
+      name: "Dia da Independ\xEAncia",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2026-09-07",
+      endDate: "2026-09-07",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Dia da Independ\xEAncia",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Independence Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2026-10-12-our-lady-of-aparecida",
+      name: "Nossa Senhora Aparecida",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2026-10-12",
+      endDate: "2026-10-12",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Nossa Senhora Aparecida",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Our Lady of Aparecida",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2026-11-02-all-souls-day",
+      name: "Dia de Finados",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2026-11-02",
+      endDate: "2026-11-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Dia de Finados",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "All Souls' Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2026-11-15-republic-proclamation-day",
+      name: "Proclama\xE7\xE3o da Rep\xFAblica",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2026-11-15",
+      endDate: "2026-11-15",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Proclama\xE7\xE3o da Rep\xFAblica",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Republic Proclamation Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2026-11-20-black-awareness-day",
+      name: "Dia da Consci\xEAncia Negra",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2026-11-20",
+      endDate: "2026-11-20",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Dia da Consci\xEAncia Negra",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Black Awareness Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2026-12-25-christmas-day",
+      name: "Natal",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2026-12-25",
+      endDate: "2026-12-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Natal",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2027-01-01-new-year-s-day",
+      name: "Confraterniza\xE7\xE3o Universal",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2027-01-01",
+      endDate: "2027-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Confraterniza\xE7\xE3o Universal",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2027-02-08-carnival",
+      name: "Carnaval",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2027-02-08",
+      endDate: "2027-02-08",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Carnaval",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Carnival",
+        "Bank",
+        "Optional"
+      ]
+    },
+    {
+      id: "holiday-br-2027-02-09-carnival",
+      name: "Carnaval",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2027-02-09",
+      endDate: "2027-02-09",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Carnaval",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Carnival",
+        "Bank",
+        "Optional"
+      ]
+    },
+    {
+      id: "holiday-br-2027-03-26-good-friday",
+      name: "Sexta-feira Santa",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2027-03-26",
+      endDate: "2027-03-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Sexta-feira Santa",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Good Friday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2027-03-28-easter-sunday",
+      name: "Domingo de P\xE1scoa",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2027-03-28",
+      endDate: "2027-03-28",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Domingo de P\xE1scoa",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Easter Sunday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2027-04-21-tiradentes",
+      name: "Dia de Tiradentes",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2027-04-21",
+      endDate: "2027-04-21",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Dia de Tiradentes",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Tiradentes",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2027-05-01-labour-day",
+      name: "Dia do Trabalhador",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2027-05-01",
+      endDate: "2027-05-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Dia do Trabalhador",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2027-05-27-corpus-christi",
+      name: "Corpus Christi",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2027-05-27",
+      endDate: "2027-05-27",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Corpus Christi",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Corpus Christi",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2027-07-09-constitutionalist-revolution-of-1932",
+      name: "Revolu\xE7\xE3o Constitucionalista de 1932",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2027-07-09",
+      endDate: "2027-07-09",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Revolu\xE7\xE3o Constitucionalista de 1932",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Constitutionalist Revolution of 1932",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2027-09-07-independence-day",
+      name: "Dia da Independ\xEAncia",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2027-09-07",
+      endDate: "2027-09-07",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Dia da Independ\xEAncia",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Independence Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2027-10-12-our-lady-of-aparecida",
+      name: "Nossa Senhora Aparecida",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2027-10-12",
+      endDate: "2027-10-12",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Nossa Senhora Aparecida",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Our Lady of Aparecida",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2027-11-02-all-souls-day",
+      name: "Dia de Finados",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2027-11-02",
+      endDate: "2027-11-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Dia de Finados",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "All Souls' Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2027-11-15-republic-proclamation-day",
+      name: "Proclama\xE7\xE3o da Rep\xFAblica",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2027-11-15",
+      endDate: "2027-11-15",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Proclama\xE7\xE3o da Rep\xFAblica",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Republic Proclamation Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2027-11-20-black-awareness-day",
+      name: "Dia da Consci\xEAncia Negra",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2027-11-20",
+      endDate: "2027-11-20",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Dia da Consci\xEAncia Negra",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Black Awareness Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-br-2027-12-25-christmas-day",
+      name: "Natal",
+      region: "BR",
+      countryCode: "BR",
+      startDate: "2027-12-25",
+      endDate: "2027-12-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Natal",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-01-01-new-year-s-day",
+      name: "New Year's Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-01-01",
+      endDate: "2026-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe New Year's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-02-16-family-day",
+      name: "Family Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-02-16",
+      endDate: "2026-02-16",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Family Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Family Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-02-16-heritage-day",
+      name: "Heritage Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-02-16",
+      endDate: "2026-02-16",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Heritage Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Heritage Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-02-16-islander-day",
+      name: "Islander Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-02-16",
+      endDate: "2026-02-16",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Islander Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Islander Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-02-16-louis-riel-day",
+      name: "Louis Riel Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-02-16",
+      endDate: "2026-02-16",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Louis Riel Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Louis Riel Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-03-17-saint-patrick-s-day",
+      name: "Saint Patrick's Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-03-17",
+      endDate: "2026-03-17",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Saint Patrick's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Saint Patrick's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-04-03-good-friday",
+      name: "Good Friday",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-04-03",
+      endDate: "2026-04-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Good Friday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Good Friday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-04-06-easter-monday",
+      name: "Easter Monday",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-04-06",
+      endDate: "2026-04-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Easter Monday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Easter Monday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-04-23-saint-george-s-day",
+      name: "Saint George's Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-04-23",
+      endDate: "2026-04-23",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Saint George's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Saint George's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-05-18-national-patriots-day",
+      name: "National Patriots' Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-05-18",
+      endDate: "2026-05-18",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe National Patriots' Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "National Patriots' Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-05-18-victoria-day",
+      name: "Victoria Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-05-18",
+      endDate: "2026-05-18",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Victoria Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Victoria Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-06-21-national-aboriginal-day",
+      name: "National Aboriginal Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-06-21",
+      endDate: "2026-06-21",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe National Aboriginal Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "National Aboriginal Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-06-24-discovery-day",
+      name: "Discovery Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-06-24",
+      endDate: "2026-06-24",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Discovery Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Discovery Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-06-24-national-holiday",
+      name: "F\xEAte nationale du Qu\xE9bec",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-06-24",
+      endDate: "2026-06-24",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe F\xEAte nationale du Qu\xE9bec",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "National Holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-07-01-canada-day",
+      name: "Canada Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-07-01",
+      endDate: "2026-07-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Canada Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Canada Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-07-12-orangemen-s-day",
+      name: "Orangemen's Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-07-12",
+      endDate: "2026-07-12",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Orangemen's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Orangemen's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-08-03-british-columbia-day",
+      name: "British Columbia Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-08-03",
+      endDate: "2026-08-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe British Columbia Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "British Columbia Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-08-03-civic-holiday",
+      name: "Civic Holiday",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-08-03",
+      endDate: "2026-08-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Civic Holiday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Civic Holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-08-03-heritage-day",
+      name: "Heritage Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-08-03",
+      endDate: "2026-08-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Heritage Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Heritage Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-08-03-natal-day",
+      name: "Natal Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-08-03",
+      endDate: "2026-08-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Natal Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Natal Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-08-03-new-brunswick-day",
+      name: "New Brunswick Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-08-03",
+      endDate: "2026-08-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe New Brunswick Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Brunswick Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-08-03-saskatchewan-day",
+      name: "Saskatchewan Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-08-03",
+      endDate: "2026-08-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Saskatchewan Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Saskatchewan Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-08-17-discovery-day",
+      name: "Discovery Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-08-17",
+      endDate: "2026-08-17",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Discovery Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Discovery Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-08-17-gold-cup-parade-day",
+      name: "Gold Cup Parade Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-08-17",
+      endDate: "2026-08-17",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Gold Cup Parade Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Gold Cup Parade Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-09-07-labour-day",
+      name: "Labour Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-09-07",
+      endDate: "2026-09-07",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Labour Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-09-30-national-day-for-truth-and-reconciliation",
+      name: "National Day for Truth and Reconciliation",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-09-30",
+      endDate: "2026-09-30",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe National Day for Truth and Reconciliation",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "National Day for Truth and Reconciliation",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-10-12-thanksgiving",
+      name: "Thanksgiving",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-10-12",
+      endDate: "2026-10-12",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Thanksgiving",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Thanksgiving",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-11-11-armistice-day",
+      name: "Armistice Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-11-11",
+      endDate: "2026-11-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Armistice Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Armistice Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-11-11-remembrance-day",
+      name: "Remembrance Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-11-11",
+      endDate: "2026-11-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Remembrance Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Remembrance Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-12-25-christmas-day",
+      name: "Christmas Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-12-25",
+      endDate: "2026-12-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Christmas Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2026-12-26-st-stephen-s-day",
+      name: "Boxing Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2026-12-26",
+      endDate: "2026-12-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Boxing Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "St. Stephen's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-01-01-new-year-s-day",
+      name: "New Year's Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-01-01",
+      endDate: "2027-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe New Year's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-02-15-family-day",
+      name: "Family Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-02-15",
+      endDate: "2027-02-15",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Family Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Family Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-02-15-heritage-day",
+      name: "Heritage Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-02-15",
+      endDate: "2027-02-15",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Heritage Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Heritage Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-02-15-islander-day",
+      name: "Islander Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-02-15",
+      endDate: "2027-02-15",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Islander Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Islander Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-02-15-louis-riel-day",
+      name: "Louis Riel Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-02-15",
+      endDate: "2027-02-15",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Louis Riel Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Louis Riel Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-03-17-saint-patrick-s-day",
+      name: "Saint Patrick's Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-03-17",
+      endDate: "2027-03-17",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Saint Patrick's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Saint Patrick's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-03-26-good-friday",
+      name: "Good Friday",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-03-26",
+      endDate: "2027-03-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Good Friday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Good Friday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-03-29-easter-monday",
+      name: "Easter Monday",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-03-29",
+      endDate: "2027-03-29",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Easter Monday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Easter Monday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-04-23-saint-george-s-day",
+      name: "Saint George's Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-04-23",
+      endDate: "2027-04-23",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Saint George's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Saint George's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-05-24-national-patriots-day",
+      name: "National Patriots' Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-05-24",
+      endDate: "2027-05-24",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe National Patriots' Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "National Patriots' Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-05-24-victoria-day",
+      name: "Victoria Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-05-24",
+      endDate: "2027-05-24",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Victoria Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Victoria Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-06-21-national-aboriginal-day",
+      name: "National Aboriginal Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-06-21",
+      endDate: "2027-06-21",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe National Aboriginal Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "National Aboriginal Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-06-24-discovery-day",
+      name: "Discovery Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-06-24",
+      endDate: "2027-06-24",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Discovery Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Discovery Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-06-24-national-holiday",
+      name: "F\xEAte nationale du Qu\xE9bec",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-06-24",
+      endDate: "2027-06-24",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe F\xEAte nationale du Qu\xE9bec",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "National Holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-07-01-canada-day",
+      name: "Canada Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-07-01",
+      endDate: "2027-07-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Canada Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Canada Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-07-12-orangemen-s-day",
+      name: "Orangemen's Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-07-12",
+      endDate: "2027-07-12",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Orangemen's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Orangemen's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-08-02-british-columbia-day",
+      name: "British Columbia Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-08-02",
+      endDate: "2027-08-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe British Columbia Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "British Columbia Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-08-02-civic-holiday",
+      name: "Civic Holiday",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-08-02",
+      endDate: "2027-08-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Civic Holiday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Civic Holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-08-02-heritage-day",
+      name: "Heritage Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-08-02",
+      endDate: "2027-08-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Heritage Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Heritage Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-08-02-natal-day",
+      name: "Natal Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-08-02",
+      endDate: "2027-08-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Natal Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Natal Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-08-02-new-brunswick-day",
+      name: "New Brunswick Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-08-02",
+      endDate: "2027-08-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe New Brunswick Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Brunswick Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-08-02-saskatchewan-day",
+      name: "Saskatchewan Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-08-02",
+      endDate: "2027-08-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Saskatchewan Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Saskatchewan Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-08-16-discovery-day",
+      name: "Discovery Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-08-16",
+      endDate: "2027-08-16",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Discovery Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Discovery Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-08-16-gold-cup-parade-day",
+      name: "Gold Cup Parade Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-08-16",
+      endDate: "2027-08-16",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Gold Cup Parade Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Gold Cup Parade Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-09-06-labour-day",
+      name: "Labour Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-09-06",
+      endDate: "2027-09-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Labour Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-09-30-national-day-for-truth-and-reconciliation",
+      name: "National Day for Truth and Reconciliation",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-09-30",
+      endDate: "2027-09-30",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe National Day for Truth and Reconciliation",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "National Day for Truth and Reconciliation",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-10-11-thanksgiving",
+      name: "Thanksgiving",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-10-11",
+      endDate: "2027-10-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Thanksgiving",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Thanksgiving",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-11-11-armistice-day",
+      name: "Armistice Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-11-11",
+      endDate: "2027-11-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Armistice Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Armistice Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-11-11-remembrance-day",
+      name: "Remembrance Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-11-11",
+      endDate: "2027-11-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Remembrance Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Remembrance Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-12-25-christmas-day",
+      name: "Christmas Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-12-25",
+      endDate: "2027-12-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Christmas Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ca-2027-12-26-st-stephen-s-day",
+      name: "Boxing Day",
+      region: "CA",
+      countryCode: "CA",
+      startDate: "2027-12-26",
+      endDate: "2027-12-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Boxing Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "St. Stephen's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-01-01-new-year-s-day",
+      name: "Neujahr",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-01-01",
+      endDate: "2026-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Neujahr",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-01-06-epiphany",
+      name: "Heilige Drei K\xF6nige",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-01-06",
+      endDate: "2026-01-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Heilige Drei K\xF6nige",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Epiphany",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-03-08-international-women-s-day",
+      name: "Internationaler Frauentag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-03-08",
+      endDate: "2026-03-08",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Internationaler Frauentag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "International Women's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-04-03-good-friday",
+      name: "Karfreitag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-04-03",
+      endDate: "2026-04-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Karfreitag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Good Friday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-04-05-easter-sunday",
+      name: "Ostersonntag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-04-05",
+      endDate: "2026-04-05",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Ostersonntag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Easter Sunday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-04-06-easter-monday",
+      name: "Ostermontag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-04-06",
+      endDate: "2026-04-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Ostermontag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Easter Monday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-05-01-labour-day",
+      name: "Tag der Arbeit",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-05-01",
+      endDate: "2026-05-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Tag der Arbeit",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-05-14-ascension-day",
+      name: "Christi Himmelfahrt",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-05-14",
+      endDate: "2026-05-14",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Christi Himmelfahrt",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Ascension Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-05-24-pentecost",
+      name: "Pfingstsonntag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-05-24",
+      endDate: "2026-05-24",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Pfingstsonntag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Pentecost",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-05-25-whit-monday",
+      name: "Pfingstmontag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-05-25",
+      endDate: "2026-05-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Pfingstmontag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Whit Monday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-06-04-corpus-christi",
+      name: "Fronleichnam",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-06-04",
+      endDate: "2026-06-04",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Fronleichnam",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Corpus Christi",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-08-15-assumption-day",
+      name: "Mari\xE4 Himmelfahrt",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-08-15",
+      endDate: "2026-08-15",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Mari\xE4 Himmelfahrt",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Assumption Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-09-20-world-children-s-day",
+      name: "Weltkindertag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-09-20",
+      endDate: "2026-09-20",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Weltkindertag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "World Children's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-10-03-german-unity-day",
+      name: "Tag der Deutschen Einheit",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-10-03",
+      endDate: "2026-10-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Tag der Deutschen Einheit",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "German Unity Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-10-31-reformation-day",
+      name: "Reformationstag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-10-31",
+      endDate: "2026-10-31",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Reformationstag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Reformation Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-11-01-all-saints-day",
+      name: "Allerheiligen",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-11-01",
+      endDate: "2026-11-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Allerheiligen",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "All Saints' Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-11-18-repentance-and-prayer-day",
+      name: "Bu\xDF- und Bettag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-11-18",
+      endDate: "2026-11-18",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Bu\xDF- und Bettag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Repentance and Prayer Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-12-25-christmas-day",
+      name: "Erster Weihnachtstag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-12-25",
+      endDate: "2026-12-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Erster Weihnachtstag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2026-12-26-st-stephen-s-day",
+      name: "Zweiter Weihnachtstag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2026-12-26",
+      endDate: "2026-12-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Zweiter Weihnachtstag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "St. Stephen's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-01-01-new-year-s-day",
+      name: "Neujahr",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-01-01",
+      endDate: "2027-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Neujahr",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-01-06-epiphany",
+      name: "Heilige Drei K\xF6nige",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-01-06",
+      endDate: "2027-01-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Heilige Drei K\xF6nige",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Epiphany",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-03-08-international-women-s-day",
+      name: "Internationaler Frauentag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-03-08",
+      endDate: "2027-03-08",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Internationaler Frauentag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "International Women's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-03-26-good-friday",
+      name: "Karfreitag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-03-26",
+      endDate: "2027-03-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Karfreitag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Good Friday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-03-28-easter-sunday",
+      name: "Ostersonntag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-03-28",
+      endDate: "2027-03-28",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Ostersonntag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Easter Sunday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-03-29-easter-monday",
+      name: "Ostermontag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-03-29",
+      endDate: "2027-03-29",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Ostermontag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Easter Monday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-05-01-labour-day",
+      name: "Tag der Arbeit",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-05-01",
+      endDate: "2027-05-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Tag der Arbeit",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-05-06-ascension-day",
+      name: "Christi Himmelfahrt",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-05-06",
+      endDate: "2027-05-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Christi Himmelfahrt",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Ascension Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-05-16-pentecost",
+      name: "Pfingstsonntag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-05-16",
+      endDate: "2027-05-16",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Pfingstsonntag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Pentecost",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-05-17-whit-monday",
+      name: "Pfingstmontag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-05-17",
+      endDate: "2027-05-17",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Pfingstmontag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Whit Monday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-05-27-corpus-christi",
+      name: "Fronleichnam",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-05-27",
+      endDate: "2027-05-27",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Fronleichnam",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Corpus Christi",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-08-15-assumption-day",
+      name: "Mari\xE4 Himmelfahrt",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-08-15",
+      endDate: "2027-08-15",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Mari\xE4 Himmelfahrt",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Assumption Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-09-20-world-children-s-day",
+      name: "Weltkindertag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-09-20",
+      endDate: "2027-09-20",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Weltkindertag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "World Children's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-10-03-german-unity-day",
+      name: "Tag der Deutschen Einheit",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-10-03",
+      endDate: "2027-10-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Tag der Deutschen Einheit",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "German Unity Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-10-31-reformation-day",
+      name: "Reformationstag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-10-31",
+      endDate: "2027-10-31",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Reformationstag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Reformation Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-11-01-all-saints-day",
+      name: "Allerheiligen",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-11-01",
+      endDate: "2027-11-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Allerheiligen",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "All Saints' Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-11-17-repentance-and-prayer-day",
+      name: "Bu\xDF- und Bettag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-11-17",
+      endDate: "2027-11-17",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Bu\xDF- und Bettag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Repentance and Prayer Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-12-25-christmas-day",
+      name: "Erster Weihnachtstag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-12-25",
+      endDate: "2027-12-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Erster Weihnachtstag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-de-2027-12-26-st-stephen-s-day",
+      name: "Zweiter Weihnachtstag",
+      region: "DE",
+      countryCode: "DE",
+      startDate: "2027-12-26",
+      endDate: "2027-12-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Zweiter Weihnachtstag",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "St. Stephen's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2026-01-01-new-year-s-day",
+      name: "Jour de l'an",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2026-01-01",
+      endDate: "2026-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Jour de l'an",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2026-04-06-easter-monday",
+      name: "Lundi de P\xE2ques",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2026-04-06",
+      endDate: "2026-04-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Lundi de P\xE2ques",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Easter Monday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2026-05-01-labour-day",
+      name: "F\xEAte du Travail",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2026-05-01",
+      endDate: "2026-05-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe F\xEAte du Travail",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2026-05-08-victory-in-europe-day",
+      name: "Victoire 1945",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2026-05-08",
+      endDate: "2026-05-08",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Victoire 1945",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Victory in Europe Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2026-05-14-ascension-day",
+      name: "Ascension",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2026-05-14",
+      endDate: "2026-05-14",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Ascension",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Ascension Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2026-05-25-whit-monday",
+      name: "Lundi de Pentec\xF4te",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2026-05-25",
+      endDate: "2026-05-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Lundi de Pentec\xF4te",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Whit Monday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2026-07-14-bastille-day",
+      name: "F\xEAte nationale",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2026-07-14",
+      endDate: "2026-07-14",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe F\xEAte nationale",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Bastille Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2026-08-15-assumption-day",
+      name: "Assomption",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2026-08-15",
+      endDate: "2026-08-15",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Assomption",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Assumption Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2026-11-01-all-saints-day",
+      name: "Toussaint",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2026-11-01",
+      endDate: "2026-11-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Toussaint",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "All Saints' Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2026-11-11-armistice-day",
+      name: "Armistice 1918",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2026-11-11",
+      endDate: "2026-11-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Armistice 1918",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Armistice Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2026-12-25-christmas-day",
+      name: "No\xEBl",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2026-12-25",
+      endDate: "2026-12-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe No\xEBl",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2027-01-01-new-year-s-day",
+      name: "Jour de l'an",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2027-01-01",
+      endDate: "2027-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Jour de l'an",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2027-03-29-easter-monday",
+      name: "Lundi de P\xE2ques",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2027-03-29",
+      endDate: "2027-03-29",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Lundi de P\xE2ques",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Easter Monday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2027-05-01-labour-day",
+      name: "F\xEAte du Travail",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2027-05-01",
+      endDate: "2027-05-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe F\xEAte du Travail",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2027-05-06-ascension-day",
+      name: "Ascension",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2027-05-06",
+      endDate: "2027-05-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Ascension",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Ascension Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2027-05-08-victory-in-europe-day",
+      name: "Victoire 1945",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2027-05-08",
+      endDate: "2027-05-08",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Victoire 1945",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Victory in Europe Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2027-05-17-whit-monday",
+      name: "Lundi de Pentec\xF4te",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2027-05-17",
+      endDate: "2027-05-17",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Lundi de Pentec\xF4te",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Whit Monday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2027-07-14-bastille-day",
+      name: "F\xEAte nationale",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2027-07-14",
+      endDate: "2027-07-14",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe F\xEAte nationale",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Bastille Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2027-08-15-assumption-day",
+      name: "Assomption",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2027-08-15",
+      endDate: "2027-08-15",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Assomption",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Assumption Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2027-11-01-all-saints-day",
+      name: "Toussaint",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2027-11-01",
+      endDate: "2027-11-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Toussaint",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "All Saints' Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2027-11-11-armistice-day",
+      name: "Armistice 1918",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2027-11-11",
+      endDate: "2027-11-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Armistice 1918",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Armistice Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-fr-2027-12-25-christmas-day",
+      name: "No\xEBl",
+      region: "FR",
+      countryCode: "FR",
+      startDate: "2027-12-25",
+      endDate: "2027-12-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe No\xEBl",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2026-01-01-new-year-s-day",
+      name: "New Year's Day",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2026-01-01",
+      endDate: "2026-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe New Year's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2026-01-02-2-january",
+      name: "2 January",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2026-01-02",
+      endDate: "2026-01-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe 2 January",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "2 January",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2026-03-17-saint-patrick-s-day",
+      name: "Saint Patrick's Day",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2026-03-17",
+      endDate: "2026-03-17",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Saint Patrick's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Saint Patrick's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2026-04-03-good-friday",
+      name: "Good Friday",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2026-04-03",
+      endDate: "2026-04-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Good Friday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Good Friday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2026-04-06-easter-monday",
+      name: "Easter Monday",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2026-04-06",
+      endDate: "2026-04-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Easter Monday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Easter Monday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2026-05-04-early-may-bank-holiday",
+      name: "Early May Bank Holiday",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2026-05-04",
+      endDate: "2026-05-04",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Early May Bank Holiday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Early May Bank Holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2026-05-25-spring-bank-holiday",
+      name: "Spring Bank Holiday",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2026-05-25",
+      endDate: "2026-05-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Spring Bank Holiday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Spring Bank Holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2026-06-15-world-cup-bank-holiday",
+      name: "World Cup Bank Holiday",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2026-06-15",
+      endDate: "2026-06-15",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe World Cup Bank Holiday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "World Cup Bank Holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2026-07-13-battle-of-the-boyne",
+      name: "Battle of the Boyne",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2026-07-13",
+      endDate: "2026-07-13",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Battle of the Boyne",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Battle of the Boyne",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2026-08-03-summer-bank-holiday",
+      name: "Summer Bank Holiday",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2026-08-03",
+      endDate: "2026-08-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Summer Bank Holiday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Summer Bank Holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2026-08-31-summer-bank-holiday",
+      name: "Summer Bank Holiday",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2026-08-31",
+      endDate: "2026-08-31",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Summer Bank Holiday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Summer Bank Holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2026-11-30-saint-andrew-s-day",
+      name: "Saint Andrew's Day",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2026-11-30",
+      endDate: "2026-11-30",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Saint Andrew's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Saint Andrew's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2026-12-25-christmas-day",
+      name: "Christmas Day",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2026-12-25",
+      endDate: "2026-12-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Christmas Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2026-12-28-st-stephen-s-day",
+      name: "Boxing Day",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2026-12-28",
+      endDate: "2026-12-28",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Boxing Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "St. Stephen's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2027-01-01-new-year-s-day",
+      name: "New Year's Day",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2027-01-01",
+      endDate: "2027-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe New Year's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2027-01-02-2-january",
+      name: "2 January",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2027-01-02",
+      endDate: "2027-01-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe 2 January",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "2 January",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2027-03-17-saint-patrick-s-day",
+      name: "Saint Patrick's Day",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2027-03-17",
+      endDate: "2027-03-17",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Saint Patrick's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Saint Patrick's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2027-03-26-good-friday",
+      name: "Good Friday",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2027-03-26",
+      endDate: "2027-03-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Good Friday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Good Friday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2027-03-29-easter-monday",
+      name: "Easter Monday",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2027-03-29",
+      endDate: "2027-03-29",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Easter Monday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Easter Monday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2027-05-03-early-may-bank-holiday",
+      name: "Early May Bank Holiday",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2027-05-03",
+      endDate: "2027-05-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Early May Bank Holiday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Early May Bank Holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2027-05-31-spring-bank-holiday",
+      name: "Spring Bank Holiday",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2027-05-31",
+      endDate: "2027-05-31",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Spring Bank Holiday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Spring Bank Holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2027-07-12-battle-of-the-boyne",
+      name: "Battle of the Boyne",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2027-07-12",
+      endDate: "2027-07-12",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Battle of the Boyne",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Battle of the Boyne",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2027-08-02-summer-bank-holiday",
+      name: "Summer Bank Holiday",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2027-08-02",
+      endDate: "2027-08-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Summer Bank Holiday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Summer Bank Holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2027-08-30-summer-bank-holiday",
+      name: "Summer Bank Holiday",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2027-08-30",
+      endDate: "2027-08-30",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Summer Bank Holiday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Summer Bank Holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2027-11-30-saint-andrew-s-day",
+      name: "Saint Andrew's Day",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2027-11-30",
+      endDate: "2027-11-30",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Saint Andrew's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Saint Andrew's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2027-12-27-christmas-day",
+      name: "Christmas Day",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2027-12-27",
+      endDate: "2027-12-27",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Christmas Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-gb-2027-12-28-st-stephen-s-day",
+      name: "Boxing Day",
+      region: "GB",
+      countryCode: "GB",
+      startDate: "2027-12-28",
+      endDate: "2027-12-28",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Boxing Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "St. Stephen's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2026-01-01-new-year-s-day",
+      name: "\u5143\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2026-01-01",
+      endDate: "2026-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u5143\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2026-01-12-coming-of-age-day",
+      name: "\u6210\u4EBA\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2026-01-12",
+      endDate: "2026-01-12",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u6210\u4EBA\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Coming of Age Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2026-02-11-foundation-day",
+      name: "\u5EFA\u56FD\u8A18\u5FF5\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2026-02-11",
+      endDate: "2026-02-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u5EFA\u56FD\u8A18\u5FF5\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Foundation Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2026-02-23-the-emperor-s-birthday",
+      name: "\u5929\u7687\u8A95\u751F\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2026-02-23",
+      endDate: "2026-02-23",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u5929\u7687\u8A95\u751F\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "The Emperor's Birthday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2026-03-20-vernal-equinox-day",
+      name: "\u6625\u5206\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2026-03-20",
+      endDate: "2026-03-20",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u6625\u5206\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Vernal Equinox Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2026-04-29-sh-wa-day",
+      name: "\u662D\u548C\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2026-04-29",
+      endDate: "2026-04-29",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u662D\u548C\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Sh\u014Dwa Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2026-05-04-greenery-day",
+      name: "\u307F\u3069\u308A\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2026-05-04",
+      endDate: "2026-05-04",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u307F\u3069\u308A\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Greenery Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2026-05-05-children-s-day",
+      name: "\u3053\u3069\u3082\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2026-05-05",
+      endDate: "2026-05-05",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u3053\u3069\u3082\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Children's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2026-05-06-constitution-memorial-day",
+      name: "\u61B2\u6CD5\u8A18\u5FF5\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2026-05-06",
+      endDate: "2026-05-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u61B2\u6CD5\u8A18\u5FF5\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Constitution Memorial Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2026-07-20-marine-day",
+      name: "\u6D77\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2026-07-20",
+      endDate: "2026-07-20",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u6D77\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Marine Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2026-08-11-mountain-day",
+      name: "\u5C71\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2026-08-11",
+      endDate: "2026-08-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u5C71\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Mountain Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2026-09-21-respect-for-the-aged-day",
+      name: "\u656C\u8001\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2026-09-21",
+      endDate: "2026-09-21",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u656C\u8001\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Respect for the Aged Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2026-09-23-autumnal-equinox-day",
+      name: "\u79CB\u5206\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2026-09-23",
+      endDate: "2026-09-23",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u79CB\u5206\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Autumnal Equinox Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2026-10-12-sports-day",
+      name: "\u30B9\u30DD\u30FC\u30C4\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2026-10-12",
+      endDate: "2026-10-12",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u30B9\u30DD\u30FC\u30C4\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Sports Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2026-11-03-culture-day",
+      name: "\u6587\u5316\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2026-11-03",
+      endDate: "2026-11-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u6587\u5316\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Culture Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2026-11-23-labour-thanksgiving-day",
+      name: "\u52E4\u52B4\u611F\u8B1D\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2026-11-23",
+      endDate: "2026-11-23",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u52E4\u52B4\u611F\u8B1D\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Thanksgiving Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2027-01-01-new-year-s-day",
+      name: "\u5143\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2027-01-01",
+      endDate: "2027-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u5143\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2027-01-11-coming-of-age-day",
+      name: "\u6210\u4EBA\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2027-01-11",
+      endDate: "2027-01-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u6210\u4EBA\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Coming of Age Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2027-02-11-foundation-day",
+      name: "\u5EFA\u56FD\u8A18\u5FF5\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2027-02-11",
+      endDate: "2027-02-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u5EFA\u56FD\u8A18\u5FF5\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Foundation Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2027-02-23-the-emperor-s-birthday",
+      name: "\u5929\u7687\u8A95\u751F\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2027-02-23",
+      endDate: "2027-02-23",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u5929\u7687\u8A95\u751F\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "The Emperor's Birthday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2027-03-21-vernal-equinox-day",
+      name: "\u6625\u5206\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2027-03-21",
+      endDate: "2027-03-21",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u6625\u5206\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Vernal Equinox Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2027-04-29-sh-wa-day",
+      name: "\u662D\u548C\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2027-04-29",
+      endDate: "2027-04-29",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u662D\u548C\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Sh\u014Dwa Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2027-05-03-constitution-memorial-day",
+      name: "\u61B2\u6CD5\u8A18\u5FF5\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2027-05-03",
+      endDate: "2027-05-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u61B2\u6CD5\u8A18\u5FF5\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Constitution Memorial Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2027-05-04-greenery-day",
+      name: "\u307F\u3069\u308A\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2027-05-04",
+      endDate: "2027-05-04",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u307F\u3069\u308A\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Greenery Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2027-05-05-children-s-day",
+      name: "\u3053\u3069\u3082\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2027-05-05",
+      endDate: "2027-05-05",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u3053\u3069\u3082\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Children's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2027-07-19-marine-day",
+      name: "\u6D77\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2027-07-19",
+      endDate: "2027-07-19",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u6D77\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Marine Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2027-08-11-mountain-day",
+      name: "\u5C71\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2027-08-11",
+      endDate: "2027-08-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u5C71\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Mountain Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2027-09-20-respect-for-the-aged-day",
+      name: "\u656C\u8001\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2027-09-20",
+      endDate: "2027-09-20",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u656C\u8001\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Respect for the Aged Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2027-09-23-autumnal-equinox-day",
+      name: "\u79CB\u5206\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2027-09-23",
+      endDate: "2027-09-23",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u79CB\u5206\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Autumnal Equinox Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2027-10-11-sports-day",
+      name: "\u30B9\u30DD\u30FC\u30C4\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2027-10-11",
+      endDate: "2027-10-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u30B9\u30DD\u30FC\u30C4\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Sports Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2027-11-03-culture-day",
+      name: "\u6587\u5316\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2027-11-03",
+      endDate: "2027-11-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u6587\u5316\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Culture Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-jp-2027-11-23-labour-thanksgiving-day",
+      name: "\u52E4\u52B4\u611F\u8B1D\u306E\u65E5",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "2027-11-23",
+      endDate: "2027-11-23",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u52E4\u52B4\u611F\u8B1D\u306E\u65E5",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Thanksgiving Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-01-01-new-year-s-day",
+      name: "\uC0C8\uD574",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-01-01",
+      endDate: "2026-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uC0C8\uD574",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-02-16-lunar-new-year",
+      name: "\uC124\uB0A0",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-02-16",
+      endDate: "2026-02-16",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uC124\uB0A0",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Lunar New Year",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-02-17-lunar-new-year",
+      name: "\uC124\uB0A0",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-02-17",
+      endDate: "2026-02-17",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uC124\uB0A0",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Lunar New Year",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-02-18-lunar-new-year",
+      name: "\uC124\uB0A0",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-02-18",
+      endDate: "2026-02-18",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uC124\uB0A0",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Lunar New Year",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-03-02-independence-movement-day",
+      name: "3\xB71\uC808",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-03-02",
+      endDate: "2026-03-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe 3\xB71\uC808",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Independence Movement Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-05-01-labour-day",
+      name: "\uB178\uB3D9\uC808",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-05-01",
+      endDate: "2026-05-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uB178\uB3D9\uC808",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-05-05-children-s-day",
+      name: "\uC5B4\uB9B0\uC774\uB0A0",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-05-05",
+      endDate: "2026-05-05",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uC5B4\uB9B0\uC774\uB0A0",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Children's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-05-25-buddha-s-birthday",
+      name: "\uBD80\uCC98\uB2D8 \uC624\uC2E0 \uB0A0",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-05-25",
+      endDate: "2026-05-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uBD80\uCC98\uB2D8 \uC624\uC2E0 \uB0A0",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Buddha's Birthday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-06-03-local-election-day",
+      name: "\uC9C0\uBC29 \uC120\uAC70\uC77C",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-06-03",
+      endDate: "2026-06-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uC9C0\uBC29 \uC120\uAC70\uC77C",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Local Election Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-06-06-memorial-day",
+      name: "\uD604\uCDA9\uC77C",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-06-06",
+      endDate: "2026-06-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uD604\uCDA9\uC77C",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Memorial Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-07-17-constitution-day",
+      name: "\uC81C\uD5CC\uC808",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-07-17",
+      endDate: "2026-07-17",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uC81C\uD5CC\uC808",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Constitution Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-08-17-liberation-day",
+      name: "\uAD11\uBCF5\uC808",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-08-17",
+      endDate: "2026-08-17",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uAD11\uBCF5\uC808",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Liberation Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-09-24-chuseok",
+      name: "\uCD94\uC11D",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-09-24",
+      endDate: "2026-09-24",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uCD94\uC11D",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Chuseok",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-09-25-chuseok",
+      name: "\uCD94\uC11D",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-09-25",
+      endDate: "2026-09-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uCD94\uC11D",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Chuseok",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-09-26-chuseok",
+      name: "\uCD94\uC11D",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-09-26",
+      endDate: "2026-09-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uCD94\uC11D",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Chuseok",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-10-05-national-foundation-day",
+      name: "\uAC1C\uCC9C\uC808",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-10-05",
+      endDate: "2026-10-05",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uAC1C\uCC9C\uC808",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "National Foundation Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-10-09-hangul-day",
+      name: "\uD55C\uAE00\uB0A0",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-10-09",
+      endDate: "2026-10-09",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uD55C\uAE00\uB0A0",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Hangul Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2026-12-25-christmas-day",
+      name: "\uD06C\uB9AC\uC2A4\uB9C8\uC2A4",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2026-12-25",
+      endDate: "2026-12-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uD06C\uB9AC\uC2A4\uB9C8\uC2A4",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-01-01-new-year-s-day",
+      name: "\uC0C8\uD574",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-01-01",
+      endDate: "2027-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uC0C8\uD574",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-02-06-lunar-new-year",
+      name: "\uC124\uB0A0",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-02-06",
+      endDate: "2027-02-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uC124\uB0A0",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Lunar New Year",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-02-08-lunar-new-year",
+      name: "\uC124\uB0A0",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-02-08",
+      endDate: "2027-02-08",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uC124\uB0A0",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Lunar New Year",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-02-09-lunar-new-year",
+      name: "\uC124\uB0A0",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-02-09",
+      endDate: "2027-02-09",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uC124\uB0A0",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Lunar New Year",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-03-01-independence-movement-day",
+      name: "3\xB71\uC808",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-03-01",
+      endDate: "2027-03-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe 3\xB71\uC808",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Independence Movement Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-05-03-labour-day",
+      name: "\uB178\uB3D9\uC808",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-05-03",
+      endDate: "2027-05-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uB178\uB3D9\uC808",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-05-05-children-s-day",
+      name: "\uC5B4\uB9B0\uC774\uB0A0",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-05-05",
+      endDate: "2027-05-05",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uC5B4\uB9B0\uC774\uB0A0",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Children's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-05-13-buddha-s-birthday",
+      name: "\uBD80\uCC98\uB2D8 \uC624\uC2E0 \uB0A0",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-05-13",
+      endDate: "2027-05-13",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uBD80\uCC98\uB2D8 \uC624\uC2E0 \uB0A0",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Buddha's Birthday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-06-06-memorial-day",
+      name: "\uD604\uCDA9\uC77C",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-06-06",
+      endDate: "2027-06-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uD604\uCDA9\uC77C",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Memorial Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-07-19-constitution-day",
+      name: "\uC81C\uD5CC\uC808",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-07-19",
+      endDate: "2027-07-19",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uC81C\uD5CC\uC808",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Constitution Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-08-16-liberation-day",
+      name: "\uAD11\uBCF5\uC808",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-08-16",
+      endDate: "2027-08-16",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uAD11\uBCF5\uC808",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Liberation Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-09-14-chuseok",
+      name: "\uCD94\uC11D",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-09-14",
+      endDate: "2027-09-14",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uCD94\uC11D",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Chuseok",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-09-15-chuseok",
+      name: "\uCD94\uC11D",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-09-15",
+      endDate: "2027-09-15",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uCD94\uC11D",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Chuseok",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-09-16-chuseok",
+      name: "\uCD94\uC11D",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-09-16",
+      endDate: "2027-09-16",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uCD94\uC11D",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Chuseok",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-10-04-national-foundation-day",
+      name: "\uAC1C\uCC9C\uC808",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-10-04",
+      endDate: "2027-10-04",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uAC1C\uCC9C\uC808",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "National Foundation Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-10-11-hangul-day",
+      name: "\uD55C\uAE00\uB0A0",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-10-11",
+      endDate: "2027-10-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uD55C\uAE00\uB0A0",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Hangul Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-kr-2027-12-27-christmas-day",
+      name: "\uD06C\uB9AC\uC2A4\uB9C8\uC2A4",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "2027-12-27",
+      endDate: "2027-12-27",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \uD06C\uB9AC\uC2A4\uB9C8\uC2A4",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2026-01-01-new-year-s-day",
+      name: "\u041D\u043E\u0432\u044B\u0439 \u0433\u043E\u0434",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2026-01-01",
+      endDate: "2026-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u041D\u043E\u0432\u044B\u0439 \u0433\u043E\u0434",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2026-01-02-new-year-holiday",
+      name: "\u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2026-01-02",
+      endDate: "2026-01-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2026-01-03-new-year-holiday",
+      name: "\u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2026-01-03",
+      endDate: "2026-01-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2026-01-04-new-year-holiday",
+      name: "\u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2026-01-04",
+      endDate: "2026-01-04",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2026-01-05-new-year-holiday",
+      name: "\u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2026-01-05",
+      endDate: "2026-01-05",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2026-01-06-new-year-holiday",
+      name: "\u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2026-01-06",
+      endDate: "2026-01-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2026-01-07-christmas-day-orthodox",
+      name: "\u0420\u043E\u0436\u0434\u0435\u0441\u0442\u0432\u043E \u0425\u0440\u0438\u0441\u0442\u043E\u0432\u043E",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2026-01-07",
+      endDate: "2026-01-07",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u0420\u043E\u0436\u0434\u0435\u0441\u0442\u0432\u043E \u0425\u0440\u0438\u0441\u0442\u043E\u0432\u043E",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day (Orthodox)",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2026-02-23-defender-of-the-fatherland-day",
+      name: "\u0414\u0435\u043D\u044C \u0437\u0430\u0449\u0438\u0442\u043D\u0438\u043A\u0430 \u041E\u0442\u0435\u0447\u0435\u0441\u0442\u0432\u0430",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2026-02-23",
+      endDate: "2026-02-23",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u0414\u0435\u043D\u044C \u0437\u0430\u0449\u0438\u0442\u043D\u0438\u043A\u0430 \u041E\u0442\u0435\u0447\u0435\u0441\u0442\u0432\u0430",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Defender of the Fatherland Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2026-03-08-international-women-s-day",
+      name: "\u041C\u0435\u0436\u0434\u0443\u043D\u0430\u0440\u043E\u0434\u043D\u044B\u0439 \u0436\u0435\u043D\u0441\u043A\u0438\u0439 \u0434\u0435\u043D\u044C",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2026-03-08",
+      endDate: "2026-03-08",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u041C\u0435\u0436\u0434\u0443\u043D\u0430\u0440\u043E\u0434\u043D\u044B\u0439 \u0436\u0435\u043D\u0441\u043A\u0438\u0439 \u0434\u0435\u043D\u044C",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "International Women's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2026-05-01-labour-day",
+      name: "\u0414\u0435\u043D\u044C \u0442\u0440\u0443\u0434\u0430",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2026-05-01",
+      endDate: "2026-05-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u0414\u0435\u043D\u044C \u0442\u0440\u0443\u0434\u0430",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2026-05-09-victory-day",
+      name: "\u0414\u0435\u043D\u044C \u041F\u043E\u0431\u0435\u0434\u044B",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2026-05-09",
+      endDate: "2026-05-09",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u0414\u0435\u043D\u044C \u041F\u043E\u0431\u0435\u0434\u044B",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Victory Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2026-06-12-russia-day",
+      name: "\u0414\u0435\u043D\u044C \u0420\u043E\u0441\u0441\u0438\u0438",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2026-06-12",
+      endDate: "2026-06-12",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u0414\u0435\u043D\u044C \u0420\u043E\u0441\u0441\u0438\u0438",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Russia Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2026-11-04-unity-day",
+      name: "\u0414\u0435\u043D\u044C \u043D\u0430\u0440\u043E\u0434\u043D\u043E\u0433\u043E \u0435\u0434\u0438\u043D\u0441\u0442\u0432\u0430",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2026-11-04",
+      endDate: "2026-11-04",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u0414\u0435\u043D\u044C \u043D\u0430\u0440\u043E\u0434\u043D\u043E\u0433\u043E \u0435\u0434\u0438\u043D\u0441\u0442\u0432\u0430",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Unity Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2027-01-01-new-year-s-day",
+      name: "\u041D\u043E\u0432\u044B\u0439 \u0433\u043E\u0434",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2027-01-01",
+      endDate: "2027-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u041D\u043E\u0432\u044B\u0439 \u0433\u043E\u0434",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2027-01-02-new-year-holiday",
+      name: "\u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2027-01-02",
+      endDate: "2027-01-02",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2027-01-03-new-year-holiday",
+      name: "\u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2027-01-03",
+      endDate: "2027-01-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2027-01-04-new-year-holiday",
+      name: "\u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2027-01-04",
+      endDate: "2027-01-04",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2027-01-05-new-year-holiday",
+      name: "\u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2027-01-05",
+      endDate: "2027-01-05",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2027-01-06-new-year-holiday",
+      name: "\u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2027-01-06",
+      endDate: "2027-01-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u041D\u043E\u0432\u043E\u0433\u043E\u0434\u043D\u0438\u0435 \u043A\u0430\u043D\u0438\u043A\u0443\u043B\u044B",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year holiday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2027-01-07-christmas-day-orthodox",
+      name: "\u0420\u043E\u0436\u0434\u0435\u0441\u0442\u0432\u043E \u0425\u0440\u0438\u0441\u0442\u043E\u0432\u043E",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2027-01-07",
+      endDate: "2027-01-07",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u0420\u043E\u0436\u0434\u0435\u0441\u0442\u0432\u043E \u0425\u0440\u0438\u0441\u0442\u043E\u0432\u043E",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day (Orthodox)",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2027-02-23-defender-of-the-fatherland-day",
+      name: "\u0414\u0435\u043D\u044C \u0437\u0430\u0449\u0438\u0442\u043D\u0438\u043A\u0430 \u041E\u0442\u0435\u0447\u0435\u0441\u0442\u0432\u0430",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2027-02-23",
+      endDate: "2027-02-23",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u0414\u0435\u043D\u044C \u0437\u0430\u0449\u0438\u0442\u043D\u0438\u043A\u0430 \u041E\u0442\u0435\u0447\u0435\u0441\u0442\u0432\u0430",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Defender of the Fatherland Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2027-03-08-international-women-s-day",
+      name: "\u041C\u0435\u0436\u0434\u0443\u043D\u0430\u0440\u043E\u0434\u043D\u044B\u0439 \u0436\u0435\u043D\u0441\u043A\u0438\u0439 \u0434\u0435\u043D\u044C",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2027-03-08",
+      endDate: "2027-03-08",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u041C\u0435\u0436\u0434\u0443\u043D\u0430\u0440\u043E\u0434\u043D\u044B\u0439 \u0436\u0435\u043D\u0441\u043A\u0438\u0439 \u0434\u0435\u043D\u044C",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "International Women's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2027-05-01-labour-day",
+      name: "\u0414\u0435\u043D\u044C \u0442\u0440\u0443\u0434\u0430",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2027-05-01",
+      endDate: "2027-05-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u0414\u0435\u043D\u044C \u0442\u0440\u0443\u0434\u0430",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2027-05-09-victory-day",
+      name: "\u0414\u0435\u043D\u044C \u041F\u043E\u0431\u0435\u0434\u044B",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2027-05-09",
+      endDate: "2027-05-09",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u0414\u0435\u043D\u044C \u041F\u043E\u0431\u0435\u0434\u044B",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Victory Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2027-06-12-russia-day",
+      name: "\u0414\u0435\u043D\u044C \u0420\u043E\u0441\u0441\u0438\u0438",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2027-06-12",
+      endDate: "2027-06-12",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u0414\u0435\u043D\u044C \u0420\u043E\u0441\u0441\u0438\u0438",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Russia Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-ru-2027-11-04-unity-day",
+      name: "\u0414\u0435\u043D\u044C \u043D\u0430\u0440\u043E\u0434\u043D\u043E\u0433\u043E \u0435\u0434\u0438\u043D\u0441\u0442\u0432\u0430",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "2027-11-04",
+      endDate: "2027-11-04",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe \u0414\u0435\u043D\u044C \u043D\u0430\u0440\u043E\u0434\u043D\u043E\u0433\u043E \u0435\u0434\u0438\u043D\u0441\u0442\u0432\u0430",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Unity Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2026-01-01-new-year-s-day",
+      name: "New Year's Day",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2026-01-01",
+      endDate: "2026-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe New Year's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2026-02-17-chinese-new-year",
+      name: "Chinese New Year",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2026-02-17",
+      endDate: "2026-02-17",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Chinese New Year",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Chinese New Year",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2026-02-18-chinese-new-year",
+      name: "Chinese New Year",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2026-02-18",
+      endDate: "2026-02-18",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Chinese New Year",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Chinese New Year",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2026-03-21-hari-raya-puasa",
+      name: "Hari Raya Puasa",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2026-03-21",
+      endDate: "2026-03-21",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Hari Raya Puasa",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Hari Raya Puasa",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2026-04-03-good-friday",
+      name: "Good Friday",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2026-04-03",
+      endDate: "2026-04-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Good Friday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Good Friday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2026-05-01-labour-day",
+      name: "Labour Day",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2026-05-01",
+      endDate: "2026-05-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Labour Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2026-05-27-hari-raya-haji",
+      name: "Hari Raya Haji",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2026-05-27",
+      endDate: "2026-05-27",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Hari Raya Haji",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Hari Raya Haji",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2026-06-01-vesak-day",
+      name: "Vesak Day",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2026-06-01",
+      endDate: "2026-06-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Vesak Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Vesak Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2026-08-10-national-day",
+      name: "National Day",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2026-08-10",
+      endDate: "2026-08-10",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe National Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "National Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2026-11-09-deepavali",
+      name: "Deepavali",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2026-11-09",
+      endDate: "2026-11-09",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Deepavali",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Deepavali",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2026-12-25-christmas-day",
+      name: "Christmas Day",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2026-12-25",
+      endDate: "2026-12-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Christmas Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2027-01-01-new-year-s-day",
+      name: "New Year's Day",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2027-01-01",
+      endDate: "2027-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe New Year's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2027-02-06-chinese-new-year",
+      name: "Chinese New Year",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2027-02-06",
+      endDate: "2027-02-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Chinese New Year",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Chinese New Year",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2027-02-08-chinese-new-year",
+      name: "Chinese New Year",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2027-02-08",
+      endDate: "2027-02-08",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Chinese New Year",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Chinese New Year",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2027-03-10-hari-raya-puasa",
+      name: "Hari Raya Puasa",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2027-03-10",
+      endDate: "2027-03-10",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Hari Raya Puasa",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Hari Raya Puasa",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2027-03-26-good-friday",
+      name: "Good Friday",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2027-03-26",
+      endDate: "2027-03-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Good Friday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Good Friday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2027-05-01-labour-day",
+      name: "Labour Day",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2027-05-01",
+      endDate: "2027-05-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Labour Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2027-05-17-hari-raya-haji",
+      name: "Hari Raya Haji",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2027-05-17",
+      endDate: "2027-05-17",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Hari Raya Haji",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Hari Raya Haji",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2027-05-20-vesak-day",
+      name: "Vesak Day",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2027-05-20",
+      endDate: "2027-05-20",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Vesak Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Vesak Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2027-08-09-national-day",
+      name: "National Day",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2027-08-09",
+      endDate: "2027-08-09",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe National Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "National Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2027-10-28-deepavali",
+      name: "Deepavali",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2027-10-28",
+      endDate: "2027-10-28",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Deepavali",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Deepavali",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-sg-2027-12-25-christmas-day",
+      name: "Christmas Day",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "2027-12-25",
+      endDate: "2027-12-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Christmas Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-us-2026-01-01-new-year-s-day",
+      name: "New Year's Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2026-01-01",
+      endDate: "2026-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe New Year's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2026-01-19-martin-luther-king-jr-day",
+      name: "Martin Luther King, Jr. Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2026-01-19",
+      endDate: "2026-01-19",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Martin Luther King, Jr. Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Martin Luther King, Jr. Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2026-02-12-lincoln-s-birthday",
+      name: "Lincoln's Birthday",
+      region: "US",
+      countryCode: "US",
+      startDate: "2026-02-12",
+      endDate: "2026-02-12",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Lincoln's Birthday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Lincoln's Birthday",
+        "Observance"
+      ]
+    },
+    {
+      id: "holiday-us-2026-02-16-presidents-day",
+      name: "Washington's Birthday",
+      region: "US",
+      countryCode: "US",
+      startDate: "2026-02-16",
+      endDate: "2026-02-16",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Washington's Birthday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Presidents Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2026-04-03-good-friday",
+      name: "Good Friday",
+      region: "US",
+      countryCode: "US",
+      startDate: "2026-04-03",
+      endDate: "2026-04-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Good Friday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Good Friday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-us-2026-05-08-truman-day",
+      name: "Truman Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2026-05-08",
+      endDate: "2026-05-08",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Truman Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Truman Day",
+        "School",
+        "Authorities"
+      ]
+    },
+    {
+      id: "holiday-us-2026-05-25-memorial-day",
+      name: "Memorial Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2026-05-25",
+      endDate: "2026-05-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Memorial Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Memorial Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2026-06-19-juneteenth-national-independence-day",
+      name: "Juneteenth National Independence Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2026-06-19",
+      endDate: "2026-06-19",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Juneteenth National Independence Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Juneteenth National Independence Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2026-07-03-independence-day",
+      name: "Independence Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2026-07-03",
+      endDate: "2026-07-03",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Independence Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Independence Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2026-09-07-labour-day",
+      name: "Labor Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2026-09-07",
+      endDate: "2026-09-07",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Labor Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2026-10-12-columbus-day",
+      name: "Columbus Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2026-10-12",
+      endDate: "2026-10-12",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Columbus Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Columbus Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-us-2026-10-12-indigenous-peoples-day",
+      name: "Indigenous Peoples' Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2026-10-12",
+      endDate: "2026-10-12",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Indigenous Peoples' Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Indigenous Peoples' Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-us-2026-11-11-veterans-day",
+      name: "Veterans Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2026-11-11",
+      endDate: "2026-11-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Veterans Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Veterans Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2026-11-26-thanksgiving-day",
+      name: "Thanksgiving Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2026-11-26",
+      endDate: "2026-11-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Thanksgiving Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Thanksgiving Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2026-12-25-christmas-day",
+      name: "Christmas Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2026-12-25",
+      endDate: "2026-12-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Christmas Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2027-01-01-new-year-s-day",
+      name: "New Year's Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2027-01-01",
+      endDate: "2027-01-01",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe New Year's Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "New Year's Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2027-01-18-martin-luther-king-jr-day",
+      name: "Martin Luther King, Jr. Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2027-01-18",
+      endDate: "2027-01-18",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Martin Luther King, Jr. Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Martin Luther King, Jr. Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2027-02-12-lincoln-s-birthday",
+      name: "Lincoln's Birthday",
+      region: "US",
+      countryCode: "US",
+      startDate: "2027-02-12",
+      endDate: "2027-02-12",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Lincoln's Birthday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Lincoln's Birthday",
+        "Observance"
+      ]
+    },
+    {
+      id: "holiday-us-2027-02-15-presidents-day",
+      name: "Washington's Birthday",
+      region: "US",
+      countryCode: "US",
+      startDate: "2027-02-15",
+      endDate: "2027-02-15",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Washington's Birthday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Presidents Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2027-03-26-good-friday",
+      name: "Good Friday",
+      region: "US",
+      countryCode: "US",
+      startDate: "2027-03-26",
+      endDate: "2027-03-26",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Good Friday",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Good Friday",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-us-2027-05-08-truman-day",
+      name: "Truman Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2027-05-08",
+      endDate: "2027-05-08",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Truman Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Truman Day",
+        "School",
+        "Authorities"
+      ]
+    },
+    {
+      id: "holiday-us-2027-05-31-memorial-day",
+      name: "Memorial Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2027-05-31",
+      endDate: "2027-05-31",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Memorial Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Memorial Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2027-06-18-juneteenth-national-independence-day",
+      name: "Juneteenth National Independence Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2027-06-18",
+      endDate: "2027-06-18",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Juneteenth National Independence Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Juneteenth National Independence Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2027-07-05-independence-day",
+      name: "Independence Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2027-07-05",
+      endDate: "2027-07-05",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Independence Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Independence Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2027-09-06-labour-day",
+      name: "Labor Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2027-09-06",
+      endDate: "2027-09-06",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Labor Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Labour Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2027-10-11-columbus-day",
+      name: "Columbus Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2027-10-11",
+      endDate: "2027-10-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Columbus Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Columbus Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-us-2027-10-11-indigenous-peoples-day",
+      name: "Indigenous Peoples' Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2027-10-11",
+      endDate: "2027-10-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Indigenous Peoples' Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Indigenous Peoples' Day",
+        "Public"
+      ]
+    },
+    {
+      id: "holiday-us-2027-11-11-veterans-day",
+      name: "Veterans Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2027-11-11",
+      endDate: "2027-11-11",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Veterans Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Veterans Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2027-11-25-thanksgiving-day",
+      name: "Thanksgiving Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2027-11-25",
+      endDate: "2027-11-25",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Thanksgiving Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Thanksgiving Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "holiday-us-2027-12-24-christmas-day",
+      name: "Christmas Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "2027-12-24",
+      endDate: "2027-12-24",
+      category: "civic",
+      motif: "sun",
+      callout: "Observe Christmas Day",
+      themeKey: "editorial",
+      priority: 60,
+      tags: [
+        "Christmas Day",
+        "Public",
+        "Bank"
+      ]
+    },
+    {
+      id: "in-diwali",
+      name: "Diwali",
+      region: "IN",
+      countryCode: "IN",
+      startDate: "10-20",
+      endDate: "11-15",
+      category: "cultural",
+      motif: "diya",
+      callout: "Celebrate the Festival of Lights",
+      themeKey: "indiaFestive",
+      priority: 100,
+      tags: [
+        "festival of lights",
+        "deepavali"
+      ]
+    },
+    {
+      id: "in-holi",
+      name: "Holi",
+      region: "IN",
+      countryCode: "IN",
+      startDate: "03-01",
+      endDate: "03-31",
+      category: "cultural",
+      motif: "diya",
+      callout: "Celebrate color and spring",
+      themeKey: "indiaFestive",
+      priority: 85,
+      tags: [
+        "spring"
+      ]
+    },
+    {
+      id: "in-independence",
+      name: "India Independence Day",
+      region: "IN",
+      countryCode: "IN",
+      startDate: "08-15",
+      endDate: "08-15",
+      category: "civic",
+      motif: "sun",
+      callout: "Mark India's Independence Day",
+      themeKey: "indiaFestive",
+      priority: 80,
+      tags: [
+        "national day"
+      ]
+    },
+    {
+      id: "in-year-end",
+      name: "India Year End Festival Season",
+      region: "IN",
+      countryCode: "IN",
+      startDate: "12-01",
+      endDate: "12-31",
+      category: "cultural",
+      motif: "lantern",
+      callout: "Celebrate the year end festival season",
+      themeKey: "indiaFestive",
+      priority: 55,
+      tags: [
+        "year end"
+      ]
+    },
+    {
+      id: "jp-golden-week",
+      name: "Golden Week",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "04-29",
+      endDate: "05-05",
+      category: "cultural",
+      motif: "sun",
+      callout: "Make the most of Golden Week",
+      themeKey: "editorial",
+      priority: 75,
+      tags: [
+        "holiday"
+      ]
+    },
+    {
+      id: "jp-new-year",
+      name: "Japanese New Year",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "01-01",
+      endDate: "01-03",
+      category: "cultural",
+      motif: "lantern",
+      callout: "Welcome the New Year",
+      themeKey: "arctic",
+      priority: 80,
+      tags: [
+        "shogatsu"
+      ]
+    },
+    {
+      id: "jp-sakura",
+      name: "Sakura Season",
+      region: "JP",
+      countryCode: "JP",
+      startDate: "03-20",
+      endDate: "04-30",
+      category: "cultural",
+      motif: "sakura",
+      callout: "Welcome the cherry blossom season",
+      themeKey: "sakura",
+      priority: 90,
+      tags: [
+        "cherry blossom",
+        "hanami"
+      ]
+    },
+    {
+      id: "kr-chuseok",
+      name: "Chuseok Season",
+      region: "KR",
+      countryCode: "KR",
+      startDate: "09-01",
+      endDate: "10-15",
+      category: "cultural",
+      motif: "market",
+      callout: "Celebrate the harvest season",
+      themeKey: "harvest",
+      priority: 80,
+      tags: [
+        "harvest festival"
+      ]
+    },
+    {
+      id: "ru-new-year",
+      name: "Russian New Year",
+      region: "RU",
+      countryCode: "RU",
+      startDate: "12-31",
+      endDate: "01-08",
+      category: "cultural",
+      motif: "frost",
+      callout: "Welcome the New Year",
+      themeKey: "arctic",
+      priority: 90,
+      tags: [
+        "winter"
+      ]
+    },
+    {
+      id: "sg-national-day",
+      name: "Singapore National Day",
+      region: "SG",
+      countryCode: "SG",
+      startDate: "08-09",
+      endDate: "08-09",
+      category: "civic",
+      motif: "lantern",
+      callout: "Celebrate Singapore National Day",
+      themeKey: "editorial",
+      priority: 75,
+      tags: [
+        "national day"
+      ]
+    },
+    {
+      id: "us-halloween",
+      name: "Halloween",
+      region: "US",
+      countryCode: "US",
+      startDate: "10-01",
+      endDate: "10-31",
+      category: "cultural",
+      motif: "lantern",
+      callout: "Explore the Halloween season",
+      themeKey: "harvest",
+      priority: 75,
+      tags: [
+        "autumn"
+      ]
+    },
+    {
+      id: "us-holiday-season",
+      name: "US Holiday Season",
+      region: "US",
+      countryCode: "US",
+      startDate: "12-01",
+      endDate: "12-31",
+      category: "cultural",
+      motif: "frost",
+      callout: "Celebrate the holiday season",
+      themeKey: "holiday",
+      priority: 70,
+      tags: [
+        "winter holiday"
+      ]
+    },
+    {
+      id: "us-independence",
+      name: "US Independence Day",
+      region: "US",
+      countryCode: "US",
+      startDate: "07-04",
+      endDate: "07-04",
+      category: "civic",
+      motif: "sun",
+      callout: "Celebrate Independence Day",
+      themeKey: "editorial",
+      priority: 80,
+      tags: [
+        "fourth of july"
+      ]
+    },
+    {
+      id: "us-thanksgiving",
+      name: "Thanksgiving",
+      region: "US",
+      countryCode: "US",
+      startDate: "11-20",
+      endDate: "11-30",
+      category: "cultural",
+      motif: "market",
+      callout: "Gather for Thanksgiving",
+      themeKey: "harvest",
+      priority: 85,
+      tags: [
+        "harvest"
+      ]
+    }
+  ];
+
   // src/engine/regionalEvents.ts
   var palettes = {
     india: { background: "#fffaf0", foreground: "#2b1808", accent: "#92400e", ctaBackground: "#92400e", ctaForeground: "#ffffff" },
@@ -442,17 +7283,82 @@ var DynoDanSDK = (() => {
     const theme = region === "IN" ? [3, 8, 9, 10, 11, 12].includes(month) ? palettes.indiaFestive : palettes.india : region === "JP" && motif === "sakura" ? palettes.sakura : motif === "market" && (region === "DE" || region === "US") ? palettes.harvest : region === "RU" || region === "JP" ? [1, 2, 12].includes(month) ? palettes.arctic : palettes.ice : [11, 12].includes(month) ? palettes.holiday : palettes.editorial;
     return { id: `${region.toLowerCase()}-${month}`, region, month, name, theme, festivalTag: `${region.toLowerCase()}-${month}-${name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`, motif, callout: `${name} inspiration for ${region}`, illustrative: true };
   }));
-  function resolveRegionalEvent(region, now = Date.now(), timeZone) {
-    const date = typeof now === "number" ? new Date(now) : now;
+  var themeByKey = {
+    indiaFestive: palettes.indiaFestive,
+    sakura: palettes.sakura,
+    arctic: palettes.arctic,
+    editorial: palettes.editorial,
+    holiday: palettes.holiday,
+    harvest: palettes.harvest
+  };
+  var rows = globalEventsCatalog_default;
+  var GLOBAL_EVENTS = rows.map((row) => ({ ...row, theme: themeByKey[row.themeKey] ?? palettes.editorial }));
+  function dateParts(value, timeZone) {
+    const date = value instanceof Date ? value : typeof value === "number" ? new Date(value) : new Date(value);
     if (!Number.isFinite(date.getTime())) return void 0;
-    let month;
     try {
-      const parts = new Intl.DateTimeFormat("en", { month: "numeric", ...timeZone ? { timeZone } : {} }).formatToParts(date);
-      month = Number(parts.find((part) => part.type === "month")?.value);
+      const parts = new Intl.DateTimeFormat("en", { year: "numeric", month: "2-digit", day: "2-digit", ...timeZone ? { timeZone } : {} }).formatToParts(date);
+      return { year: Number(parts.find((part) => part.type === "year")?.value), month: Number(parts.find((part) => part.type === "month")?.value), day: Number(parts.find((part) => part.type === "day")?.value) };
     } catch {
       return void 0;
     }
-    return REGIONAL_EVENTS.find((event) => event.region === region && event.month === month);
+  }
+  function ordinal(month, day) {
+    return month * 100 + day;
+  }
+  function eventContainsDate(event, parts) {
+    const parse = (input) => {
+      const monthDay = /^(\d{2})-(\d{2})$/.exec(input);
+      if (monthDay) return { value: ordinal(Number(monthDay[1]), Number(monthDay[2])), fullDate: false };
+      const iso = /^(\d{4})-(\d{2})-(\d{2})$/.exec(input);
+      return iso ? { value: Number(iso[1]) * 1e4 + ordinal(Number(iso[2]), Number(iso[3])), fullDate: true } : void 0;
+    };
+    const start = parse(event.startDate);
+    const end = parse(event.endDate);
+    if (!start || !end || start.fullDate !== end.fullDate) return false;
+    const value = start.fullDate ? parts.year * 1e4 + ordinal(parts.month, parts.day) : ordinal(parts.month, parts.day);
+    return start.value <= end.value ? value >= start.value && value <= end.value : value >= start.value || value <= end.value;
+  }
+  function windowWidth(event) {
+    const parse = (input) => {
+      const iso = /^(\d{4})-(\d{2})-(\d{2})$/.exec(input);
+      if (iso) return { value: Date.UTC(Number(iso[1]), Number(iso[2]) - 1, Number(iso[3])) / 864e5, fullDate: true };
+      const monthDay = /^(\d{2})-(\d{2})$/.exec(input);
+      return monthDay ? { value: ordinal(Number(monthDay[1]), Number(monthDay[2])), fullDate: false } : { value: 0, fullDate: false };
+    };
+    const start = parse(event.startDate);
+    const end = parse(event.endDate);
+    return start.fullDate && end.fullDate ? Math.abs(end.value - start.value) : start.value <= end.value ? end.value - start.value : 1231 - start.value + end.value;
+  }
+  function queryGlobalEvents(query = {}) {
+    const selectedDate = query.date ?? query.now;
+    const parts = selectedDate === void 0 ? void 0 : dateParts(selectedDate, query.timeZone);
+    const search = query.search?.trim().toLocaleLowerCase();
+    return GLOBAL_EVENTS.filter((event) => {
+      if (query.region && event.region !== query.region && event.region !== "GLOBAL") return false;
+      if (query.countryCode && event.countryCode !== query.countryCode.toUpperCase() && event.countryCode !== "GLOBAL") return false;
+      if (query.category && event.category !== query.category) return false;
+      if (query.motif && event.motif !== query.motif) return false;
+      if (selectedDate !== void 0 && (!parts || !eventContainsDate(event, parts))) return false;
+      if (search && ![event.name, event.callout, ...event.tags ?? []].some((value) => value.toLocaleLowerCase().includes(search))) return false;
+      return true;
+    }).sort((a, b) => {
+      const countryA = query.countryCode && a.countryCode === query.countryCode.toUpperCase() ? 1 : 0;
+      const countryB = query.countryCode && b.countryCode === query.countryCode.toUpperCase() ? 1 : 0;
+      const regionA = query.region && a.region === query.region ? 1 : 0;
+      const regionB = query.region && b.region === query.region ? 1 : 0;
+      return countryB - countryA || regionB - regionA || windowWidth(a) - windowWidth(b) || b.priority - a.priority || a.id.localeCompare(b.id);
+    });
+  }
+  function resolveRegionalEvent(region, now = Date.now(), timeZone) {
+    const date = typeof now === "number" ? new Date(now) : now;
+    if (!Number.isFinite(date.getTime())) return void 0;
+    const parts = dateParts(date, timeZone);
+    if (!parts) return void 0;
+    const base = REGIONAL_EVENTS.find((event) => event.region === region && event.month === parts.month);
+    if (!base) return void 0;
+    const matching = queryGlobalEvents({ region, date, timeZone }).filter((event) => event.region === region && event.category === "cultural").sort((a, b) => b.priority - a.priority)[0];
+    return matching ? { ...base, name: matching.name, theme: matching.theme, motif: matching.motif, callout: matching.callout, festivalTag: matching.id } : base;
   }
 
   // src/sdk/domMutator.ts

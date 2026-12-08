@@ -151,4 +151,21 @@ assert.deepStrictEqual(seenUrls, [
   'http://localhost:8787/api/reward',
 ])
 
+// 7. Verify first-visit contextKey selects distinct layout/motion starter arms
+const ctxStorage = new Map()
+const ctxAdapter = createGitifyFetchAdapter({
+  sdk: {
+    loadPersistedSiteState: (id) => ctxStorage.get(id),
+    savePersistedSiteState: (s) => { ctxStorage.set(s.siteId, s); return true },
+  },
+})
+const mobilePolicy = await (await ctxAdapter('/api/policy?siteId=gitify&contextKey=' + encodeURIComponent('IN|mobile|night|new|fast|motion'))).json()
+assert.strictEqual(mobilePolicy.selectedArmId, 'gitify-mobile-compact')
+const reducedPolicy = await (await ctxAdapter('/api/policy?siteId=gitify&contextKey=' + encodeURIComponent('RU|desktop|night|new|fast|reduced'))).json()
+assert.strictEqual(reducedPolicy.selectedArmId, 'gitify-static-accessible')
+const challengePolicy = await (await ctxAdapter('/api/policy?siteId=gitify&contextKey=' + encodeURIComponent('DE|desktop|night|new|fast|motion'))).json()
+assert.strictEqual(challengePolicy.selectedArmId, 'gitify-challenge-first')
+const showcasePolicy = await (await ctxAdapter('/api/policy?siteId=gitify&contextKey=' + encodeURIComponent('US|desktop|day|new|fast|motion'))).json()
+assert.strictEqual(showcasePolicy.selectedArmId, 'gitify-parallax-showcase')
+
 console.log('dyno-dan integration test passed')

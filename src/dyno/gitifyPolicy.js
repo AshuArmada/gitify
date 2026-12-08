@@ -130,6 +130,14 @@ function makeFreshLocalToken(now) {
   return `${encoded}.local`
 }
 
+function pickStarterArmForContextKey(contextKey) {
+  const [region = 'US', device = 'desktop', , , network = 'fast', motion = 'motion'] = String(contextKey || '').split('|')
+  if (motion === 'reduced') return 'gitify-static-accessible'
+  if (device === 'mobile' || network === 'slow') return 'gitify-mobile-compact'
+  if (region === 'IN' || region === 'DE') return 'gitify-challenge-first'
+  return 'gitify-parallax-showcase'
+}
+
 export function createDefaultGitifyPolicyState(now = Date.now()) {
   const globalPriors = {}
   for (const arm of GITIFY_ARMS) {
@@ -267,9 +275,34 @@ export function createGitifyFetchAdapter({
     if (method === 'GET' && url.includes('/api/policy')) {
       const now = Date.now()
       const state = loadState()
+      const parsed = new URL(url, 'http://localhost')
+      const ctxKey = parsed.searchParams.get('contextKey') || ''
+      const existingBucket = ctxKey ? state.policy.contextPosteriors[ctxKey] : undefined
+      let selectedArmId
+      let assignmentMode
+      if (ctxKey && (!existingBucket || Object.keys(existingBucket).length === 0)) {
+        const preferredId = pickStarterArmForContextKey(ctxKey)
+        const seededBucket = {}
+        for (const arm of state.arms) {
+          seededBucket[arm.id] = {
+            armId: arm.id,
+            alpha: arm.id === preferredId ? 8 : 1,
+            beta: arm.id === preferredId ? 1 : 2,
+            updatedAt: now,
+          }
+        }
+        state.policy.contextPosteriors = {
+          ...state.policy.contextPosteriors,
+          [ctxKey]: seededBucket,
+        }
+        saveState(state)
+        selectedArmId = preferredId
+        assignmentMode = 'bandit'
+      }
       const sessionId = `local_${now.toString(36)}_${Math.random().toString(36).slice(2, 8)}`
       return jsonResponse({
         ...state,
+        ...(selectedArmId ? { selectedArmId, assignmentMode } : {}),
         sessionId,
         sessionToken: makeFreshLocalToken(now),
       })
