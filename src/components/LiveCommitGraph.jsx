@@ -275,6 +275,43 @@ export default function LiveCommitGraph({ commits = [], onSelectCommit }) {
           )
         })}
       </svg>
+
+      {commits.length > 0 && (
+        <div
+          className="live-commit-chips"
+          style={{
+            display: 'flex',
+            flexWrap: 'wrap',
+            gap: '6px',
+            marginTop: '8px',
+            paddingTop: '8px',
+            borderTop: '1px solid rgba(51, 65, 85, 0.4)'
+          }}
+        >
+          {commits.slice(-5).reverse().map((commit) => (
+            <button
+              key={`chip-${commit.hash}`}
+              type="button"
+              onClick={() => onSelectCommit && onSelectCommit(commit)}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '6px',
+                background: 'rgba(15, 23, 42, 0.72)',
+                border: `1px solid ${commit.is_head ? 'rgba(16, 185, 129, 0.45)' : 'rgba(71, 85, 105, 0.55)'}`,
+                borderRadius: '6px',
+                padding: '2px 8px',
+                color: '#cbd5e1',
+                fontSize: '0.72rem',
+                cursor: 'pointer'
+              }}
+            >
+              <code style={{ color: '#38bdf8' }}>{commit.hash}</code>
+              <span>{commit.message}</span>
+            </button>
+          ))}
+        </div>
+      )}
       
       {/* Styles for pulsing HEAD animation and node interactions */}
       <style>{`

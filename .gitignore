@@ -86,3 +86,8 @@ server/gitify.db
 .env.production.local
 !.env.example
 !.env.production.example
+
+# QA run artifacts and evidence
+qa-evidence/
+playwright-report/
+test-results/

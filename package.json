@@ -7,8 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "node scripts/lint-frontend.mjs",
-    "test": "node scripts/test-frontend.mjs && node scripts/test-offline.mjs && node scripts/test-offline-git.mjs && vite build",
-    "e2e": "node tests/e2e/offline-lesson.spec.mjs",
+    "test": "node scripts/test-frontend.mjs && node scripts/test-offline.mjs && node scripts/test-offline-git.mjs && node scripts/test-dyno.mjs && vite build",
+    "e2e": "node tests/e2e/offline-lesson.spec.mjs && node tests/e2e/dyno-intro.spec.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

@@ -655,25 +655,28 @@ export default function TerminalShell({ lessonId, onSyncState, onSuccess, resetT
         className="terminal-header"
         style={{
           display: 'flex',
+          flexWrap: 'wrap',
           justifyContent: 'space-between',
           alignItems: 'center',
+          gap: '8px',
           borderBottom: '1px solid rgba(255,255,255,0.05)',
           paddingBottom: '8px',
           marginBottom: '10px',
           color: '#8b949e',
           fontSize: '0.8rem',
-          userSelect: 'none'
+          userSelect: 'none',
+          minWidth: 0
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-          <span style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#ef4444', display: 'inline-block' }}></span>
-          <span style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#fbbf24', display: 'inline-block' }}></span>
-          <span style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#10b981', display: 'inline-block' }}></span>
-          <span style={{ marginLeft: '6px', fontWeight: '500' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '8px', minWidth: 0, maxWidth: '100%' }}>
+          <span style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#ef4444', display: 'inline-block', flexShrink: 0 }}></span>
+          <span style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#fbbf24', display: 'inline-block', flexShrink: 0 }}></span>
+          <span style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#10b981', display: 'inline-block', flexShrink: 0 }}></span>
+          <span style={{ marginLeft: '6px', fontWeight: '500', minWidth: 0, overflowWrap: 'anywhere' }}>
             gitify@sandbox:~/workspace{promptPath}{promptBranch}
           </span>
         </div>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '8px', maxWidth: '100%' }}>
           {/* Connection status pill. Lesson 8 is a designed in-browser simulation
               (fork/PR aren't real git), so it shows a neutral "Simulation" state
               instead of implying a server connection or failure. */}
@@ -772,7 +775,7 @@ export default function TerminalShell({ lessonId, onSyncState, onSuccess, resetT
         }}
       >
         {history.map((line, idx) => (
-          <div key={idx} className={`terminal-line line-${line.type}`} style={{ whiteSpace: 'pre-wrap' }}>
+          <div key={idx} className={`terminal-line line-${line.type}`} style={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere' }}>
             <span style={{
               color: line.type === 'error' ? '#fecaca' : 
                      line.type === 'success' ? '#6ee7b7' : 
@@ -839,14 +842,17 @@ export default function TerminalShell({ lessonId, onSyncState, onSuccess, resetT
         onSubmit={handleCommandSubmit}
         style={{
           display: 'flex',
+          flexWrap: 'wrap',
           alignItems: 'center',
+          gap: '6px 8px',
           background: 'rgba(0,0,0,0.2)',
           padding: '6px 10px',
           borderRadius: '6px',
-          border: '1px solid rgba(255,255,255,0.03)'
+          border: '1px solid rgba(255,255,255,0.03)',
+          minWidth: 0
         }}
       >
-        <span style={{ color: '#10b981', marginRight: '8px', userSelect: 'none', fontWeight: '600' }}>
+        <span style={{ color: '#10b981', userSelect: 'none', fontWeight: '600', maxWidth: '100%', overflowWrap: 'anywhere' }}>
           student@gitify:~/workspace{promptPath}{promptBranch}$
         </span>
         <input 
@@ -861,7 +867,9 @@ export default function TerminalShell({ lessonId, onSyncState, onSuccess, resetT
           placeholder='Type command (e.g. "git status")...'
           disabled={isExecuting}
           style={{
-            flex: 1,
+            flex: '1 1 140px',
+            minWidth: 0,
+            width: '100%',
             background: 'transparent',
             border: 'none',
             outline: 'none',

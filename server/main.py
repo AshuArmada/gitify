@@ -31,12 +31,21 @@ async def app_lifespan(app: FastAPI):
 
 app = FastAPI(title="Gitify API", version="0.1.0", lifespan=app_lifespan)
 
+DEFAULT_CORS_ORIGINS = ",".join([
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:4173",
+    "http://127.0.0.1:4173",
+    "http://localhost:4174",
+    "http://127.0.0.1:4174",
+    "http://localhost:3000",
+    "http://127.0.0.1:3000",
+    "http://localhost:8080",
+    "http://127.0.0.1:8080",
+])
 cors_origins = [
     origin.strip()
-    for origin in os.environ.get(
-        "GITIFY_CORS_ORIGINS",
-        "http://localhost:5173,http://localhost:3000,http://localhost:8080",
-    ).split(",")
+    for origin in os.environ.get("GITIFY_CORS_ORIGINS", DEFAULT_CORS_ORIGINS).split(",")
     if origin.strip()
 ]
 cors_origin_regex = os.environ.get("GITIFY_CORS_ORIGIN_REGEX")
@@ -683,7 +692,7 @@ def run_pipeline(base_path, cwd_state, segment):
         if not stage:
             continue
         try:
-            parts = shlex.split(stage, posix=os.name != "nt")
+            parts = shlex.split(stage, posix=True)
         except ValueError as exc:
             return -1, "", f"Could not parse command: {exc}"
         if not parts:
@@ -928,12 +937,23 @@ def write_sandbox_file(data: WriteFileRequest):
 
         base_path = session_obj["base_path"]
 
-        # Security: only allow simple filenames, no path traversal.
-        # os.path.basename strips all directory separators (prevents writing inside .git/).
-        # The equality check blocks the bare '.git' entry itself.
-        filename = os.path.basename(data.filename)
-        if not filename or filename == ".git":
-            raise HTTPException(status_code=400, detail="Invalid filename.")
+        # Security: only allow simple filenames, reject any path traversal or separators.
+        raw_name = data.filename
+        if (
+            not raw_name
+            or "\x00" in raw_name
+            or "/" in raw_name
+            or "\\" in raw_name
+            or ".." in raw_name
+            or ":" in raw_name
+            or raw_name in {".", "..", ".git"}
+            or os.path.basename(raw_name) != raw_name
+        ):
+            raise HTTPException(
+                status_code=400,
+                detail="Invalid filename: path traversal is not allowed.",
+            )
+        filename = raw_name
 
         with session_obj["lock"]:
             file_path = os.path.join(base_path, filename)

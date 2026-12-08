@@ -2,9 +2,10 @@ import React, { useState, useEffect, useRef } from 'react'
 import {
   Pencil, Package, HardDrive, Cloud, Flag,
   GitBranch, Zap, ShieldCheck, HelpCircle, Lightbulb,
-  Copy, Play, Pause, RotateCw, FileText, Palette, Settings, Check
+  Copy, Play, Pause, RotateCw, FileText, Palette, Settings, Check, Sparkles
 } from 'lucide-react'
 import PretextCanvas from './PretextCanvas.jsx'
+import { useDynoDan } from '../dyno/useDynoDan.js'
 
 const STEPS = [
   {
@@ -67,6 +68,7 @@ export default function Intro({ onComplete }) {
   const [activeStep, setActiveStep] = useState(0)
   const [isPlaying, setIsPlaying] = useState(true)
   const [animationTrigger, setAnimationTrigger] = useState(0)
+  const dynoState = useDynoDan(containerRef)
 
   useEffect(() => {
     if (!isPlaying) return
@@ -160,12 +162,49 @@ export default function Intro({ onComplete }) {
           </div>
           <span className="logo-text">Gitify</span>
         </div>
+        {dynoState.active && (
+          <button
+            type="button"
+            className="dyno-status-pill"
+            aria-live="polite"
+            onClick={() => void dynoState.openControl?.()}
+            title={`Open Dyno-Dan Control Panel · active arm: ${dynoState.armId || 'verified'} (${dynoState.source})`}
+          >
+            <Sparkles size={13} strokeWidth={2.2} />
+            <span>Dyno-Dan: {dynoState.layoutMode || dynoState.motionTier || 'verified'}{dynoState.regionEventName ? ` · ${dynoState.regionEventName}` : ''}</span>
+          </button>
+        )}
       </header>
+      {dynoState.simulation && (
+        <div className="dyno-sim-banner" role="status">
+          <span className="dyno-sim-label">Simulated Visitor</span>
+          <span className="dyno-sim-detail">
+            {[
+              dynoState.simulation.region,
+              dynoState.simulation.date,
+              dynoState.simulation.time,
+              dynoState.simulation.device,
+              dynoState.simulation.network && `${dynoState.simulation.network} network`,
+              dynoState.simulation.reducedMotion && 'reduced motion',
+            ].filter(Boolean).join(' · ')}
+            {dynoState.regionEventName ? ` — ${dynoState.regionEventName}` : ''}
+          </span>
+          <span className="dyno-sim-note">Clicks here count at ¼ weight.</span>
+          <button type="button" className="dyno-sim-exit" onClick={dynoState.exitSimulation}>Exit Simulation</button>
+        </div>
+      )}
 
       {/* Hero Section */}
-      <section className="intro-hero">
+      <section className="intro-hero" data-dyno-section="gitify-hero" data-dyno-kind="hero">
         <div className="hero-content">
-          <div className="hero-badge">Learn Git & GitHub</div>
+          <div className="hero-badge-row">
+            <div className="hero-badge">Learn Git & GitHub</div>
+            {dynoState.regionEventName && (
+              <span className="dyno-region-badge" data-dyno-region-pill="true">
+                {dynoState.regionEventName}
+              </span>
+            )}
+          </div>
           <h1 className="hero-title">
             Version Control<br />
             <span className="gradient-text">Made Visual</span>
@@ -173,11 +212,12 @@ export default function Intro({ onComplete }) {
           <p className="hero-subtitle">
             Understanding how code flows from your computer to the world
           </p>
+          <div className="dyno-festival-slot" data-dyno-festival-slot="true" />
           <button className="hero-cta" onClick={() => sectionRefs.current.problem?.scrollIntoView({ behavior: 'smooth', block: 'center' })}>
             Explore the Journey ↗
           </button>
         </div>
-        <div className="hero-visual">
+        <div className="hero-visual" data-dyno-lock="true">
           <PretextCanvas scene="gitBasics" height={190} />
           <div className="mock-terminal">
             <div className="terminal-bar">
@@ -249,7 +289,7 @@ export default function Intro({ onComplete }) {
       </section>
 
       {/* Core Benefits Section */}
-      <section className="intro-features-grid">
+      <section className="intro-features-grid" data-dyno-section="gitify-features" data-dyno-kind="features">
         <div className="section-title-centered">
           <span className="features-kicker">Supercharge Your Learning</span>
           <h2>Why Learn Git Visually?</h2>
@@ -277,6 +317,8 @@ export default function Intro({ onComplete }) {
       <section 
         className={`intro-section intro-problem ${scrollTriggered.problem ? 'visible' : ''}`}
         data-section="problem"
+        data-dyno-section="gitify-challenge"
+        data-dyno-kind="proof"
         ref={el => sectionRefs.current.problem = el}
       >
         <div className="section-content">
@@ -311,6 +353,9 @@ export default function Intro({ onComplete }) {
       <section 
         className={`intro-section intro-interactive-tour ${scrollTriggered.tour ? 'visible' : ''}`}
         data-section="tour"
+        data-dyno-section="gitify-tour"
+        data-dyno-kind="locked-scene"
+        data-dyno-lock="true"
         ref={el => sectionRefs.current.tour = el}
       >
         <div className="tour-wrapper">
@@ -599,11 +644,11 @@ export default function Intro({ onComplete }) {
       </section>
 
       {/* CTA Section */}
-      <section className="intro-cta-section">
+      <section className="intro-cta-section" data-dyno-section="gitify-cta" data-dyno-kind="cta">
         <div className="cta-content">
           <h2>Ready to See It in Action?</h2>
           <p>Use the interactive demo to practice these concepts yourself. Push files through the complete workflow!</p>
-          <button className="cta-button" onClick={handleComplete}>
+          <button className="cta-button" data-dyno-cta="true" onClick={handleComplete}>
             Start Exploring →
           </button>
         </div>

@@ -387,7 +387,7 @@ export default function App() {
           <ContributorsPage onBack={() => setCurrentLesson(lastActiveLesson)} />
         </Suspense>
       ) : (
-        <div className="lesson-container-split" style={{ display: 'flex', gap: '24px', minHeight: '520px', alignItems: 'stretch', width: '100%', padding: '0 10px' }}>
+        <div className="lesson-container-split" data-dyno-lock="true" style={{ display: 'flex', gap: '24px', minHeight: '520px', alignItems: 'stretch', width: '100%', padding: '0 10px' }}>
           
           {/* Column 1: Visualizer and Live Commit DAG */}
           <div className="lesson-left-content" style={{ flex: 1.5, minWidth: '0', display: 'flex', flexDirection: 'column', gap: '16px' }}>

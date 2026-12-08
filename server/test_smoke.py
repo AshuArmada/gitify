@@ -162,12 +162,13 @@ wf_res = main.write_sandbox_file(main.WriteFileRequest(
 assert wf_res["status"] == "success", f"write-file happy path failed: {wf_res}"
 assert "hello.txt" in wf_res["sync_state"]["files"], "written file must appear in sync_state"
 
-# Path traversal: basename stripping means '../../evil.py' writes 'evil.py' in the sandbox root (safe)
-wf_traversal = main.write_sandbox_file(main.WriteFileRequest(
-    session_id="smoke-l1", lesson_id=1, filename="../../evil.py", content="pwned"))
-# The basename logic strips path components; file is written as 'evil.py' in sandbox — that's the safe behavior
-assert wf_traversal["status"] == "success", "traversal attempt should succeed as safe basename"
-assert "evil.py" in wf_traversal["sync_state"]["files"], "traversal attempt results in sandbox-local file"
+# Path traversal: '../../evil.py' must be rejected with HTTP 400 instead of silently stripping '../'
+try:
+    main.write_sandbox_file(main.WriteFileRequest(
+        session_id="smoke-l1", lesson_id=1, filename="../../evil.py", content="pwned"))
+    assert False, "traversal attempt should be rejected with HTTP 400"
+except main.HTTPException as ex:
+    assert ex.status_code == 400, f"expected 400 for path traversal, got: {ex.status_code}"
 
 # .git prefix guard was too broad — .gitignore is a legitimate file and must succeed now
 wf_gitignore = main.write_sandbox_file(main.WriteFileRequest(
@@ -245,5 +246,18 @@ _abs_results = main.expand_file_args(_base, "", ["/etc/*"])
 for _r in _abs_results:
     import os as _os
     assert not _os.path.isabs(_r), f"expand_file_args returned an absolute path: {_r}"
+
+# --- write_sandbox_file rejects path traversal explicitly with HTTP 400 ---
+for _bad_name in ("../../pwned.txt", "..\\pwned.txt", "sub/file.txt", ".git", "C:evil.txt"):
+    try:
+        main.write_sandbox_file(main.WriteFileRequest(
+            session_id="smoke-shell", lesson_id=1, filename=_bad_name, content="x"
+        ))
+        assert False, f"Expected HTTP 400 for invalid filename {_bad_name!r}"
+    except main.HTTPException as _exc:
+        assert _exc.status_code == 400, f"Expected 400, got {_exc.status_code}"
+
+assert "http://127.0.0.1:4174" in main.DEFAULT_CORS_ORIGINS
+assert "http://127.0.0.1:5173" in main.DEFAULT_CORS_ORIGINS
 
 print("backend smoke test passed")
