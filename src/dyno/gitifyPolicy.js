@@ -1,5 +1,20 @@
 export const GITIFY_SITE_ID = 'gitify'
 
+const INTRO_URL_PARAMS = [
+  'dyno_region',
+  'dyno_date',
+  'dyno_time',
+  'dyno_device',
+  'dyno_network',
+  'dyno_motion',
+  'dyno_control',
+]
+
+export function shouldForceIntroFromUrl(search = '') {
+  const params = new URLSearchParams(search)
+  return params.get('intro') === '1' || INTRO_URL_PARAMS.some((key) => Boolean(params.get(key)?.trim()))
+}
+
 export const GITIFY_ALLOWED_COPY = [
   'gitify-features.heading',
   'gitify-features.text',

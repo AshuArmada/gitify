@@ -7,11 +7,14 @@ const browser = await chromium.launch()
 let failed = false
 try {
   const context = await browser.newContext()
+  await context.addInitScript(() => {
+    localStorage.setItem('gitify_current_lesson', '1')
+  })
   const page = await context.newPage()
   const pageErrors = []
   page.on('pageerror', (err) => pageErrors.push(err.message))
 
-  await page.goto(URL, { waitUntil: 'domcontentloaded', timeout: TIMEOUT })
+  await page.goto(`${URL}/?dyno_region=IN&dyno_date=2026-10-18&dyno_time=21:00&dyno_device=mobile`, { waitUntil: 'domcontentloaded', timeout: TIMEOUT })
 
   // Dyno-Dan SDK should attach adaptive attributes to the Intro container
   const intro = page.locator('.intro-fullpage[data-dyno-motion]')
@@ -21,6 +24,9 @@ try {
   if (!motionTier || !layoutMode) {
     throw new Error(`Expected data-dyno-motion and data-dyno-layout, got motion=${motionTier}, layout=${layoutMode}`)
   }
+  await page.locator('.intro-fullpage[data-dyno-layout]').waitFor({ state: 'visible', timeout: TIMEOUT })
+  await page.locator('.dyno-sim-banner').waitFor({ state: 'visible', timeout: TIMEOUT })
+  await page.locator('[data-dyno-festival-card]').waitFor({ state: 'visible', timeout: TIMEOUT })
 
   // Dyno status pill should render cleanly on desktop and open the lazy Shadow DOM Control Panel
   const pill = page.locator('.dyno-status-pill')

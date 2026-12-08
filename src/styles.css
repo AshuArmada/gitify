@@ -6479,6 +6479,15 @@ button:disabled {
   }
 }
 
+.intro-fullpage:has(.dyno-sim-banner) .intro-navbar {
+  position: relative;
+  z-index: 20;
+}
+
+.intro-fullpage:has(.dyno-sim-banner) .intro-hero {
+  padding-top: 36px;
+}
+
 /* Dyno-Dan simulated-visitor banner (shown only for ?dyno_* visits) */
 .dyno-sim-banner {
   position: sticky;
@@ -6512,7 +6521,7 @@ button:disabled {
 .dyno-sim-exit:hover { background: #292524; }
 .dyno-sim-exit:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px; }
 @media (max-width: 768px) {
-  .dyno-sim-banner { padding-left: 56px; }
+  .dyno-sim-banner { padding: 10px clamp(12px, 3vw, 32px); }
 }
 .dyno-festival-slot { margin: 14px 0 6px; max-width: 480px; }
 .dyno-festival-slot:empty { display: none; }

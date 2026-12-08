@@ -7,7 +7,14 @@ import {
   createDefaultGitifyPolicyState,
   recordLocalGitifyReward,
   createGitifyFetchAdapter,
+  shouldForceIntroFromUrl,
 } from '../src/dyno/gitifyPolicy.js'
+
+assert.strictEqual(shouldForceIntroFromUrl('?dyno_region=IN'), true)
+assert.strictEqual(shouldForceIntroFromUrl('?dyno_motion=reduced'), true)
+assert.strictEqual(shouldForceIntroFromUrl('?intro=1'), true)
+assert.strictEqual(shouldForceIntroFromUrl(''), false)
+assert.strictEqual(shouldForceIntroFromUrl('?utm_source=x'), false)
 
 // 1. Verify bundled Dyno-Dan SDK & lazy Control Panel bundle + index.html script tag
 assert.ok(existsSync('public/dyno-sdk.global.js'), 'public/dyno-sdk.global.js must exist')

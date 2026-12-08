@@ -1,4 +1,4 @@
-import React, { useState, useEffect, lazy, Suspense } from 'react'
+import React, { useState, useEffect, useRef, lazy, Suspense } from 'react'
 import { Search, Settings, Lightbulb, Loader, CheckCircle, GripVertical } from 'lucide-react'
 import Flow from './components/Flow.jsx'
 import Intro from './components/Intro.jsx'
@@ -9,6 +9,7 @@ import FileInspector from './components/FileInspector.jsx'
 import LiveCommitGraph from './components/LiveCommitGraph.jsx'
 import PretextCanvas from './components/PretextCanvas.jsx'
 import { apiUrl, getInitialOfflineState, getInitialSubtasks } from './api.js'
+import { shouldForceIntroFromUrl } from './dyno/gitifyPolicy.js'
 
 // Only one lesson visualizer (and the rarely-visited contributors page) is on screen
 // at a time, so load each on demand to keep the initial bundle small.
@@ -32,8 +33,11 @@ const lessonFallback = (
 const lessonOrder = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 
 export default function App() {
+  const forcedIntro = typeof window !== 'undefined' ? shouldForceIntroFromUrl(window.location.search) : false
+  const hasNavigatedFromForcedIntro = useRef(false)
   const [isSidebarOpen, setIsSidebarOpen] = useState(false)
   const [currentLesson, setCurrentLesson] = useState(() => {
+    if (forcedIntro) return 0
     const saved = localStorage.getItem('gitify_current_lesson')
     if (saved !== null) {
       const parsed = parseInt(saved, 10)
@@ -44,8 +48,10 @@ export default function App() {
   const [completedLessons, setCompletedLessons] = useState([])
 
   useEffect(() => {
+    if (forcedIntro && currentLesson === 0 && !hasNavigatedFromForcedIntro.current) return
+    if (currentLesson !== 0) hasNavigatedFromForcedIntro.current = true
     localStorage.setItem('gitify_current_lesson', currentLesson)
-  }, [currentLesson])
+  }, [currentLesson, forcedIntro])
 
   const [lastActiveLesson, setLastActiveLesson] = useState(() => {
     const saved = localStorage.getItem('gitify_last_active_lesson')
